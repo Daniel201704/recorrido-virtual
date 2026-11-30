@@ -1,7 +1,7 @@
-// Recorrido 360 · generado automáticamente el 30/11/2026 08:28
+// Recorrido 360 · actualizado el 30/11/2026 14:48 (se agregaron las fotos del 20 de noviembre)
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
-const VERSION_DATOS = '202611300828';
+const VERSION_DATOS = '202611301448';
 const INICIO = 'p018';
 const PUNTOS = [
  {
@@ -355,6 +355,9 @@ const PUNTOS = [
    },
    {
     "a": "p018"
+   },
+   {
+    "a": "p156"
    }
   ]
  },
@@ -376,6 +379,9 @@ const PUNTOS = [
    },
    {
     "a": "p017"
+   },
+   {
+    "a": "p147"
    }
   ]
  },
@@ -418,6 +424,9 @@ const PUNTOS = [
    },
    {
     "a": "p021"
+   },
+   {
+    "a": "p192"
    }
   ]
  },
@@ -460,6 +469,9 @@ const PUNTOS = [
    },
    {
     "a": "p021"
+   },
+   {
+    "a": "p146"
    }
   ]
  },
@@ -565,6 +577,9 @@ const PUNTOS = [
    },
    {
     "a": "p028"
+   },
+   {
+    "a": "p236"
    }
   ]
  },
@@ -589,6 +604,9 @@ const PUNTOS = [
    },
    {
     "a": "p094"
+   },
+   {
+    "a": "p233"
    }
   ]
  },
@@ -862,6 +880,9 @@ const PUNTOS = [
    },
    {
     "a": "p040"
+   },
+   {
+    "a": "p168"
    }
   ]
  },
@@ -2032,6 +2053,9 @@ const PUNTOS = [
    },
    {
     "a": "p097"
+   },
+   {
+    "a": "p261"
    }
   ]
  },
@@ -2404,6 +2428,2947 @@ const PUNTOS = [
   "caminos": [
    {
     "a": "p112"
+   }
+  ]
+ },
+ {
+  "id": "p114",
+  "nombre": "Punto 114",
+  "foto": "panoramas/IMG_20261120_073214_00_merged.jpg",
+  "lat": 19.5849722,
+  "lng": -99.2844167,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:32",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p115"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p115",
+  "nombre": "Punto 115",
+  "foto": "panoramas/IMG_20261120_073318_00_merged.jpg",
+  "lat": 19.5849444,
+  "lng": -99.2844444,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:33",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p114"
+   },
+   {
+    "a": "p116"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p116",
+  "nombre": "Punto 116",
+  "foto": "panoramas/IMG_20261120_073759_00_merged.jpg",
+  "lat": 19.5850278,
+  "lng": -99.2843333,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:37",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p115"
+   },
+   {
+    "a": "p117"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p117",
+  "nombre": "Punto 117",
+  "foto": "panoramas/IMG_20261120_073848_00_merged.jpg",
+  "lat": 19.585,
+  "lng": -99.2843056,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:38",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p116"
+   },
+   {
+    "a": "p118"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p118",
+  "nombre": "Punto 118",
+  "foto": "panoramas/IMG_20261120_073941_00_merged.jpg",
+  "lat": 19.5849722,
+  "lng": -99.2843333,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:39",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p117"
+   },
+   {
+    "a": "p119"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p119",
+  "nombre": "Punto 119",
+  "foto": "panoramas/IMG_20261120_074039_00_merged.jpg",
+  "lat": 19.5849167,
+  "lng": -99.2843611,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:40",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p118"
+   },
+   {
+    "a": "p120"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p120",
+  "nombre": "Punto 120",
+  "foto": "panoramas/IMG_20261120_074128_00_merged.jpg",
+  "lat": 19.5847778,
+  "lng": -99.2844167,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:41",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p119"
+   },
+   {
+    "a": "p121"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p121",
+  "nombre": "Punto 121",
+  "foto": "panoramas/IMG_20261120_074251_00_merged.jpg",
+  "lat": 19.5848056,
+  "lng": -99.2844167,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:42",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p120"
+   },
+   {
+    "a": "p122"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p122",
+  "nombre": "Punto 122",
+  "foto": "panoramas/IMG_20261120_074345_00_merged.jpg",
+  "lat": 19.5849444,
+  "lng": -99.2845833,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:43",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p121"
+   },
+   {
+    "a": "p123"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p123",
+  "nombre": "Punto 123",
+  "foto": "panoramas/IMG_20261120_074508_00_merged.jpg",
+  "lat": 19.5849167,
+  "lng": -99.2846111,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:45",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p122"
+   },
+   {
+    "a": "p124"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p124",
+  "nombre": "Punto 124",
+  "foto": "panoramas/IMG_20261120_074707_00_merged.jpg",
+  "lat": 19.5848333,
+  "lng": -99.2844444,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:47",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p123"
+   },
+   {
+    "a": "p125"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p125",
+  "nombre": "Punto 125",
+  "foto": "panoramas/IMG_20261120_074819_00_merged.jpg",
+  "lat": 19.5848333,
+  "lng": -99.2846944,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:48",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p124"
+   },
+   {
+    "a": "p126"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p126",
+  "nombre": "Punto 126",
+  "foto": "panoramas/IMG_20261120_074938_00_merged.jpg",
+  "lat": 19.5848056,
+  "lng": -99.2846944,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:49",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p125"
+   },
+   {
+    "a": "p127"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p127",
+  "nombre": "Punto 127",
+  "foto": "panoramas/IMG_20261120_075026_00_merged.jpg",
+  "lat": 19.58475,
+  "lng": -99.2846944,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:50",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p126"
+   },
+   {
+    "a": "p128"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p128",
+  "nombre": "Punto 128",
+  "foto": "panoramas/IMG_20261120_075056_00_merged.jpg",
+  "lat": 19.5847222,
+  "lng": -99.2846944,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:50",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p127"
+   },
+   {
+    "a": "p129"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p129",
+  "nombre": "Punto 129",
+  "foto": "panoramas/IMG_20261120_075150_00_merged.jpg",
+  "lat": 19.5847778,
+  "lng": -99.2847222,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:51",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p128"
+   },
+   {
+    "a": "p130"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p130",
+  "nombre": "Punto 130",
+  "foto": "panoramas/IMG_20261120_075421_00_merged.jpg",
+  "lat": 19.5848333,
+  "lng": -99.2845,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:54",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p129"
+   },
+   {
+    "a": "p131"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p131",
+  "nombre": "Punto 131",
+  "foto": "panoramas/IMG_20261120_075530_00_merged.jpg",
+  "lat": 19.5848889,
+  "lng": -99.2845833,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 07:55",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p130"
+   },
+   {
+    "a": "p132"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p132",
+  "nombre": "Punto 132",
+  "foto": "panoramas/IMG_20261120_080020_00_merged.jpg",
+  "lat": 19.585,
+  "lng": -99.2843611,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:00",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p131"
+   },
+   {
+    "a": "p133"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p133",
+  "nombre": "Punto 133",
+  "foto": "panoramas/IMG_20261120_080148_00_merged.jpg",
+  "lat": 19.585,
+  "lng": -99.2844167,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:01",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p132"
+   },
+   {
+    "a": "p134"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p134",
+  "nombre": "Punto 134",
+  "foto": "panoramas/IMG_20261120_080247_00_merged.jpg",
+  "lat": 19.5850556,
+  "lng": -99.2843889,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:02",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p133"
+   },
+   {
+    "a": "p135"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p135",
+  "nombre": "Punto 135",
+  "foto": "panoramas/IMG_20261120_080342_00_merged.jpg",
+  "lat": 19.5850278,
+  "lng": -99.2845,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:03",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p134"
+   },
+   {
+    "a": "p136"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p136",
+  "nombre": "Punto 136",
+  "foto": "panoramas/IMG_20261120_080457_00_merged.jpg",
+  "lat": 19.5850833,
+  "lng": -99.2844167,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:04",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p135"
+   },
+   {
+    "a": "p137"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p137",
+  "nombre": "Punto 137",
+  "foto": "panoramas/IMG_20261120_080611_00_merged.jpg",
+  "lat": 19.5850556,
+  "lng": -99.2844444,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:06",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p136"
+   },
+   {
+    "a": "p138"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p138",
+  "nombre": "Punto 138",
+  "foto": "panoramas/IMG_20261120_080721_00_merged.jpg",
+  "lat": 19.585,
+  "lng": -99.2845556,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:07",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p137"
+   },
+   {
+    "a": "p139"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p139",
+  "nombre": "Punto 139",
+  "foto": "panoramas/IMG_20261120_080803_00_merged.jpg",
+  "lat": 19.5850278,
+  "lng": -99.2846111,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:08",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p138"
+   },
+   {
+    "a": "p140"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p140",
+  "nombre": "Punto 140",
+  "foto": "panoramas/IMG_20261120_080846_00_merged.jpg",
+  "lat": 19.5850278,
+  "lng": -99.2846389,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:08",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p139"
+   },
+   {
+    "a": "p141"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p141",
+  "nombre": "Punto 141",
+  "foto": "panoramas/IMG_20261120_081004_00_merged.jpg",
+  "lat": 19.5849444,
+  "lng": -99.2845833,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:10",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p140"
+   },
+   {
+    "a": "p142"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p142",
+  "nombre": "Punto 142",
+  "foto": "panoramas/IMG_20261120_081155_00_merged.jpg",
+  "lat": 19.5847778,
+  "lng": -99.2844444,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:11",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p141"
+   },
+   {
+    "a": "p143"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p143",
+  "nombre": "Punto 143",
+  "foto": "panoramas/IMG_20261120_081334_00_merged.jpg",
+  "lat": 19.5848056,
+  "lng": -99.2843889,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:13",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p142"
+   },
+   {
+    "a": "p144"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p144",
+  "nombre": "Punto 144",
+  "foto": "panoramas/IMG_20261120_081423_00_merged.jpg",
+  "lat": 19.5848889,
+  "lng": -99.2843889,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:14",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p143"
+   },
+   {
+    "a": "p145"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p145",
+  "nombre": "Punto 145",
+  "foto": "panoramas/IMG_20261120_081527_00_merged.jpg",
+  "lat": 19.5848333,
+  "lng": -99.2843889,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:15",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p144"
+   },
+   {
+    "a": "p146"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p146",
+  "nombre": "Punto 146",
+  "foto": "panoramas/IMG_20261120_081852_00_merged.jpg",
+  "lat": 19.5849444,
+  "lng": -99.2843056,
+  "angulo": 360,
+  "norte": 165.5,
+  "fecha": "2026-11-20 08:18",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p145"
+   },
+   {
+    "a": "p147"
+   },
+   {
+    "a": "p022"
+   }
+  ]
+ },
+ {
+  "id": "p147",
+  "nombre": "Punto 147",
+  "foto": "panoramas/IMG_20261120_082054_00_merged.jpg",
+  "lat": 19.5843056,
+  "lng": -99.2845833,
+  "angulo": 360,
+  "norte": 276.8,
+  "fecha": "2026-11-20 08:20",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p146"
+   },
+   {
+    "a": "p148"
+   },
+   {
+    "a": "p018"
+   }
+  ],
+  "revisar": true
+ },
+ {
+  "id": "p148",
+  "nombre": "Punto 148",
+  "foto": "panoramas/IMG_20261120_082145_00_merged.jpg",
+  "lat": 19.58425,
+  "lng": -99.2846389,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:21",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p147"
+   },
+   {
+    "a": "p149"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p149",
+  "nombre": "Punto 149",
+  "foto": "panoramas/IMG_20261120_082253_00_merged.jpg",
+  "lat": 19.5841667,
+  "lng": -99.2846667,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:22",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p148"
+   },
+   {
+    "a": "p150"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p150",
+  "nombre": "Punto 150",
+  "foto": "panoramas/IMG_20261120_082351_00_merged.jpg",
+  "lat": 19.5841944,
+  "lng": -99.2846111,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:23",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p149"
+   },
+   {
+    "a": "p151"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p151",
+  "nombre": "Punto 151",
+  "foto": "panoramas/IMG_20261120_082637_00_merged.jpg",
+  "lat": 19.584,
+  "lng": -99.2845278,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:26",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p150"
+   },
+   {
+    "a": "p152"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p152",
+  "nombre": "Punto 152",
+  "foto": "panoramas/IMG_20261120_082728_00_merged.jpg",
+  "lat": 19.5840278,
+  "lng": -99.2845278,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:27",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p151"
+   },
+   {
+    "a": "p153"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p153",
+  "nombre": "Punto 153",
+  "foto": "panoramas/IMG_20261120_083133_00_merged.jpg",
+  "lat": 19.5841944,
+  "lng": -99.2847222,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:31",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p152"
+   },
+   {
+    "a": "p154"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p154",
+  "nombre": "Punto 154",
+  "foto": "panoramas/IMG_20261120_083223_00_merged.jpg",
+  "lat": 19.5841944,
+  "lng": -99.2846389,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:32",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p153"
+   },
+   {
+    "a": "p155"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p155",
+  "nombre": "Punto 155",
+  "foto": "panoramas/IMG_20261120_083310_00_merged.jpg",
+  "lat": 19.5841389,
+  "lng": -99.2847222,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:33",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p154"
+   },
+   {
+    "a": "p156"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p156",
+  "nombre": "Punto 156",
+  "foto": "panoramas/IMG_20261120_083515_00_merged.jpg",
+  "lat": 19.5842778,
+  "lng": -99.2844444,
+  "angulo": 360,
+  "norte": 129.7,
+  "fecha": "2026-11-20 08:35",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p155"
+   },
+   {
+    "a": "p157"
+   },
+   {
+    "a": "p017"
+   }
+  ]
+ },
+ {
+  "id": "p157",
+  "nombre": "Punto 157",
+  "foto": "panoramas/IMG_20261120_083739_00_merged.jpg",
+  "lat": 19.5839722,
+  "lng": -99.2843333,
+  "angulo": 360,
+  "norte": 192.6,
+  "fecha": "2026-11-20 08:37",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p156"
+   },
+   {
+    "a": "p158"
+   }
+  ]
+ },
+ {
+  "id": "p158",
+  "nombre": "Punto 158",
+  "foto": "panoramas/IMG_20261120_083906_00_merged.jpg",
+  "lat": 19.5837222,
+  "lng": -99.2844722,
+  "angulo": 360,
+  "norte": 173.8,
+  "fecha": "2026-11-20 08:39",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p157"
+   },
+   {
+    "a": "p159"
+   }
+  ],
+  "revisar": true
+ },
+ {
+  "id": "p159",
+  "nombre": "Punto 159",
+  "foto": "panoramas/IMG_20261120_084034_00_merged.jpg",
+  "lat": 19.5835556,
+  "lng": -99.2843056,
+  "angulo": 360,
+  "norte": 333.0,
+  "fecha": "2026-11-20 08:40",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p158"
+   },
+   {
+    "a": "p160"
+   }
+  ]
+ },
+ {
+  "id": "p160",
+  "nombre": "Punto 160",
+  "foto": "panoramas/IMG_20261120_084220_00_merged.jpg",
+  "lat": 19.5833056,
+  "lng": -99.2843056,
+  "angulo": 360,
+  "norte": 149.6,
+  "fecha": "2026-11-20 08:42",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p159"
+   },
+   {
+    "a": "p161"
+   }
+  ]
+ },
+ {
+  "id": "p161",
+  "nombre": "Punto 161",
+  "foto": "panoramas/IMG_20261120_084440_00_merged.jpg",
+  "lat": 19.5831389,
+  "lng": -99.2837778,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:44",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p160"
+   },
+   {
+    "a": "p162"
+   }
+  ]
+ },
+ {
+  "id": "p162",
+  "nombre": "Punto 162",
+  "foto": "panoramas/IMG_20261120_084648_00_merged.jpg",
+  "lat": 19.5833056,
+  "lng": -99.2844167,
+  "angulo": 360,
+  "norte": 264.9,
+  "fecha": "2026-11-20 08:46",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p161"
+   },
+   {
+    "a": "p163"
+   }
+  ],
+  "revisar": true
+ },
+ {
+  "id": "p163",
+  "nombre": "Punto 163",
+  "foto": "panoramas/IMG_20261120_084901_00_merged.jpg",
+  "lat": 19.5836111,
+  "lng": -99.2846667,
+  "angulo": 360,
+  "norte": 63.3,
+  "fecha": "2026-11-20 08:49",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p162"
+   },
+   {
+    "a": "p164"
+   }
+  ]
+ },
+ {
+  "id": "p164",
+  "nombre": "Punto 164",
+  "foto": "panoramas/IMG_20261120_085114_00_merged.jpg",
+  "lat": 19.5840833,
+  "lng": -99.2848333,
+  "angulo": 360,
+  "norte": 141.4,
+  "fecha": "2026-11-20 08:51",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p163"
+   },
+   {
+    "a": "p165"
+   }
+  ]
+ },
+ {
+  "id": "p165",
+  "nombre": "Punto 165",
+  "foto": "panoramas/IMG_20261120_085312_00_merged.jpg",
+  "lat": 19.5847222,
+  "lng": -99.2849444,
+  "angulo": 360,
+  "norte": 0.7,
+  "fecha": "2026-11-20 08:53",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p164"
+   },
+   {
+    "a": "p166"
+   }
+  ]
+ },
+ {
+  "id": "p166",
+  "nombre": "Punto 166",
+  "foto": "panoramas/IMG_20261120_085513_00_merged.jpg",
+  "lat": 19.5851667,
+  "lng": -99.2848611,
+  "angulo": 360,
+  "norte": 23.3,
+  "fecha": "2026-11-20 08:55",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p165"
+   },
+   {
+    "a": "p167"
+   }
+  ]
+ },
+ {
+  "id": "p167",
+  "nombre": "Punto 167",
+  "foto": "panoramas/IMG_20261120_085634_00_merged.jpg",
+  "lat": 19.5855833,
+  "lng": -99.28475,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 08:56",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p166"
+   }
+  ]
+ },
+ {
+  "id": "p168",
+  "nombre": "Punto 168",
+  "foto": "panoramas/IMG_20261120_110853_00_merged.jpg",
+  "lat": 19.5850278,
+  "lng": -99.2824167,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:08",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p169"
+   },
+   {
+    "a": "p041"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p169",
+  "nombre": "Punto 169",
+  "foto": "panoramas/IMG_20261120_110949_00_merged.jpg",
+  "lat": 19.585,
+  "lng": -99.2823611,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:09",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p168"
+   },
+   {
+    "a": "p170"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p170",
+  "nombre": "Punto 170",
+  "foto": "panoramas/IMG_20261120_111054_00_merged.jpg",
+  "lat": 19.5850833,
+  "lng": -99.2824167,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:10",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p169"
+   },
+   {
+    "a": "p171"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p171",
+  "nombre": "Punto 171",
+  "foto": "panoramas/IMG_20261120_111214_00_merged.jpg",
+  "lat": 19.5849722,
+  "lng": -99.2823333,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:12",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p170"
+   },
+   {
+    "a": "p172"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p172",
+  "nombre": "Punto 172",
+  "foto": "panoramas/IMG_20261120_111554_00_merged.jpg",
+  "lat": 19.5850833,
+  "lng": -99.2833611,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:15",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p171"
+   },
+   {
+    "a": "p173"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p173",
+  "nombre": "Punto 173",
+  "foto": "panoramas/IMG_20261120_111728_00_merged.jpg",
+  "lat": 19.5849722,
+  "lng": -99.2832778,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:17",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p172"
+   },
+   {
+    "a": "p174"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p174",
+  "nombre": "Punto 174",
+  "foto": "panoramas/IMG_20261120_111929_00_merged.jpg",
+  "lat": 19.5850278,
+  "lng": -99.2833333,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:19",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p173"
+   },
+   {
+    "a": "p175"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p175",
+  "nombre": "Punto 175",
+  "foto": "panoramas/IMG_20261120_112030_00_merged.jpg",
+  "lat": 19.5849722,
+  "lng": -99.2832778,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:20",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p174"
+   },
+   {
+    "a": "p176"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p176",
+  "nombre": "Punto 176",
+  "foto": "panoramas/IMG_20261120_112118_00_merged.jpg",
+  "lat": 19.5849167,
+  "lng": -99.2833056,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:21",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p175"
+   },
+   {
+    "a": "p177"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p177",
+  "nombre": "Punto 177",
+  "foto": "panoramas/IMG_20261120_112159_00_merged.jpg",
+  "lat": 19.5849444,
+  "lng": -99.2833056,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:21",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p176"
+   },
+   {
+    "a": "p178"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p178",
+  "nombre": "Punto 178",
+  "foto": "panoramas/IMG_20261120_112259_00_merged.jpg",
+  "lat": 19.5849722,
+  "lng": -99.2832778,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:22",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p177"
+   },
+   {
+    "a": "p179"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p179",
+  "nombre": "Punto 179",
+  "foto": "panoramas/IMG_20261120_115357_00_merged.jpg",
+  "lat": 19.5848611,
+  "lng": -99.2831667,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:53",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p178"
+   },
+   {
+    "a": "p180"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p180",
+  "nombre": "Punto 180",
+  "foto": "panoramas/IMG_20261120_115517_00_merged.jpg",
+  "lat": 19.5848611,
+  "lng": -99.2831667,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:55",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p179"
+   },
+   {
+    "a": "p181"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p181",
+  "nombre": "Punto 181",
+  "foto": "panoramas/IMG_20261120_115619_00_merged.jpg",
+  "lat": 19.5850278,
+  "lng": -99.2833611,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:56",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p180"
+   },
+   {
+    "a": "p182"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p182",
+  "nombre": "Punto 182",
+  "foto": "panoramas/IMG_20261120_115707_00_merged.jpg",
+  "lat": 19.5849722,
+  "lng": -99.2832778,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 11:57",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p181"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p183",
+  "nombre": "Punto 183",
+  "foto": "panoramas/IMG_20261120_123250_00_merged.jpg",
+  "lat": 19.5840556,
+  "lng": -99.2846389,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 12:32",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p184"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p184",
+  "nombre": "Punto 184",
+  "foto": "panoramas/IMG_20261120_123540_00_merged.jpg",
+  "lat": 19.5840556,
+  "lng": -99.2845556,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 12:35",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p183"
+   },
+   {
+    "a": "p185"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p185",
+  "nombre": "Punto 185",
+  "foto": "panoramas/IMG_20261120_123739_00_merged.jpg",
+  "lat": 19.5841111,
+  "lng": -99.2846667,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 12:37",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p184"
+   },
+   {
+    "a": "p186"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p186",
+  "nombre": "Punto 186",
+  "foto": "panoramas/IMG_20261120_123832_00_merged.jpg",
+  "lat": 19.5841944,
+  "lng": -99.2846111,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 12:38",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p185"
+   },
+   {
+    "a": "p187"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p187",
+  "nombre": "Punto 187",
+  "foto": "panoramas/IMG_20261120_124122_00_merged.jpg",
+  "lat": 19.5840556,
+  "lng": -99.2844167,
+  "angulo": 360,
+  "norte": 198.1,
+  "fecha": "2026-11-20 12:41",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p186"
+   },
+   {
+    "a": "p188"
+   }
+  ]
+ },
+ {
+  "id": "p188",
+  "nombre": "Punto 188",
+  "foto": "panoramas/IMG_20261120_124249_00_merged.jpg",
+  "lat": 19.5840556,
+  "lng": -99.2845278,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 12:42",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p187"
+   },
+   {
+    "a": "p189"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p189",
+  "nombre": "Punto 189",
+  "foto": "panoramas/IMG_20261120_124355_00_merged.jpg",
+  "lat": 19.5840556,
+  "lng": -99.2845556,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 12:43",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p188"
+   },
+   {
+    "a": "p190"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p190",
+  "nombre": "Punto 190",
+  "foto": "panoramas/IMG_20261120_124608_00_merged.jpg",
+  "lat": 19.5845278,
+  "lng": -99.2846944,
+  "angulo": 360,
+  "norte": 112.8,
+  "fecha": "2026-11-20 12:46",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p189"
+   },
+   {
+    "a": "p191"
+   },
+   {
+    "a": "p193"
+   }
+  ]
+ },
+ {
+  "id": "p191",
+  "nombre": "Punto 191",
+  "foto": "panoramas/IMG_20261120_124725_00_merged.jpg",
+  "lat": 19.5845278,
+  "lng": -99.2847778,
+  "angulo": 360,
+  "norte": 112.4,
+  "fecha": "2026-11-20 12:47",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p190"
+   },
+   {
+    "a": "p192"
+   }
+  ]
+ },
+ {
+  "id": "p192",
+  "nombre": "Punto 192",
+  "foto": "panoramas/IMG_20261120_124854_00_merged.jpg",
+  "lat": 19.5845556,
+  "lng": -99.2846389,
+  "angulo": 360,
+  "norte": 350.0,
+  "fecha": "2026-11-20 12:48",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p191"
+   },
+   {
+    "a": "p193"
+   },
+   {
+    "a": "p020"
+   }
+  ],
+  "revisar": true
+ },
+ {
+  "id": "p193",
+  "nombre": "Punto 193",
+  "foto": "panoramas/IMG_20261120_125006_00_merged.jpg",
+  "lat": 19.5845556,
+  "lng": -99.2846944,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 12:50",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p192"
+   },
+   {
+    "a": "p194"
+   },
+   {
+    "a": "p190"
+   }
+  ]
+ },
+ {
+  "id": "p194",
+  "nombre": "Punto 194",
+  "foto": "panoramas/IMG_20261120_125124_00_merged.jpg",
+  "lat": 19.5848056,
+  "lng": -99.2848056,
+  "angulo": 360,
+  "norte": 165.2,
+  "fecha": "2026-11-20 12:51",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p193"
+   },
+   {
+    "a": "p195"
+   }
+  ]
+ },
+ {
+  "id": "p195",
+  "nombre": "Punto 195",
+  "foto": "panoramas/IMG_20261120_125237_00_merged.jpg",
+  "lat": 19.5849444,
+  "lng": -99.2848056,
+  "angulo": 360,
+  "norte": 294.1,
+  "fecha": "2026-11-20 12:52",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p194"
+   },
+   {
+    "a": "p196"
+   }
+  ]
+ },
+ {
+  "id": "p196",
+  "nombre": "Punto 196",
+  "foto": "panoramas/IMG_20261120_125351_00_merged.jpg",
+  "lat": 19.5850556,
+  "lng": -99.2848056,
+  "angulo": 360,
+  "norte": 2.1,
+  "fecha": "2026-11-20 12:53",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p195"
+   },
+   {
+    "a": "p197"
+   }
+  ],
+  "revisar": true
+ },
+ {
+  "id": "p197",
+  "nombre": "Punto 197",
+  "foto": "panoramas/IMG_20261120_125501_00_merged.jpg",
+  "lat": 19.5852222,
+  "lng": -99.2845833,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 12:55",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p196"
+   },
+   {
+    "a": "p198"
+   }
+  ]
+ },
+ {
+  "id": "p198",
+  "nombre": "Punto 198",
+  "foto": "panoramas/IMG_20261120_125603_00_merged.jpg",
+  "lat": 19.5854167,
+  "lng": -99.2843889,
+  "angulo": 360,
+  "norte": 104.0,
+  "fecha": "2026-11-20 12:56",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p197"
+   },
+   {
+    "a": "p199"
+   }
+  ],
+  "revisar": true
+ },
+ {
+  "id": "p199",
+  "nombre": "Punto 199",
+  "foto": "panoramas/IMG_20261120_125757_00_merged.jpg",
+  "lat": 19.5855,
+  "lng": -99.2843333,
+  "angulo": 360,
+  "norte": 271.9,
+  "fecha": "2026-11-20 12:57",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p198"
+   },
+   {
+    "a": "p200"
+   }
+  ]
+ },
+ {
+  "id": "p200",
+  "nombre": "Punto 200",
+  "foto": "panoramas/IMG_20261120_130325_00_merged.jpg",
+  "lat": 19.5848889,
+  "lng": -99.2822778,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 13:03",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p199"
+   },
+   {
+    "a": "p201"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p201",
+  "nombre": "Punto 201",
+  "foto": "panoramas/IMG_20261120_130411_00_merged.jpg",
+  "lat": 19.5849167,
+  "lng": -99.2823056,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 13:04",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p200"
+   },
+   {
+    "a": "p202"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p202",
+  "nombre": "Punto 202",
+  "foto": "panoramas/IMG_20261120_130955_00_merged.jpg",
+  "lat": 19.5850278,
+  "lng": -99.2832778,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 13:09",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p201"
+   },
+   {
+    "a": "p203"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p203",
+  "nombre": "Punto 203",
+  "foto": "panoramas/IMG_20261120_131507_00_merged.jpg",
+  "lat": 19.5850278,
+  "lng": -99.2832222,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 13:15",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p202"
+   },
+   {
+    "a": "p204"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p204",
+  "nombre": "Punto 204",
+  "foto": "panoramas/IMG_20261120_131601_00_merged.jpg",
+  "lat": 19.585,
+  "lng": -99.2832222,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 13:16",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p203"
+   },
+   {
+    "a": "p205"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p205",
+  "nombre": "Punto 205",
+  "foto": "panoramas/IMG_20261120_131658_00_merged.jpg",
+  "lat": 19.5848889,
+  "lng": -99.2832222,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 13:16",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p204"
+   },
+   {
+    "a": "p206"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p206",
+  "nombre": "Punto 206",
+  "foto": "panoramas/IMG_20261120_131750_00_merged.jpg",
+  "lat": 19.5848611,
+  "lng": -99.2832222,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 13:17",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p205"
+   },
+   {
+    "a": "p207"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p207",
+  "nombre": "Punto 207",
+  "foto": "panoramas/IMG_20261120_132214_00_merged.jpg",
+  "lat": 19.5852222,
+  "lng": -99.2829722,
+  "angulo": 360,
+  "norte": 24.2,
+  "fecha": "2026-11-20 13:22",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p206"
+   },
+   {
+    "a": "p208"
+   }
+  ]
+ },
+ {
+  "id": "p208",
+  "nombre": "Punto 208",
+  "foto": "panoramas/IMG_20261120_132355_00_merged.jpg",
+  "lat": 19.5854167,
+  "lng": -99.2830278,
+  "angulo": 360,
+  "norte": 31.6,
+  "fecha": "2026-11-20 13:23",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p207"
+   },
+   {
+    "a": "p209"
+   }
+  ]
+ },
+ {
+  "id": "p209",
+  "nombre": "Punto 209",
+  "foto": "panoramas/IMG_20261120_132527_00_merged.jpg",
+  "lat": 19.5853611,
+  "lng": -99.2832222,
+  "angulo": 360,
+  "norte": 314.1,
+  "fecha": "2026-11-20 13:25",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p208"
+   },
+   {
+    "a": "p210"
+   }
+  ]
+ },
+ {
+  "id": "p210",
+  "nombre": "Punto 210",
+  "foto": "panoramas/IMG_20261120_132654_00_merged.jpg",
+  "lat": 19.5855278,
+  "lng": -99.283,
+  "angulo": 360,
+  "norte": 58.6,
+  "fecha": "2026-11-20 13:26",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p209"
+   },
+   {
+    "a": "p211"
+   }
+  ]
+ },
+ {
+  "id": "p211",
+  "nombre": "Punto 211",
+  "foto": "panoramas/IMG_20261120_152225_00_merged.jpg",
+  "lat": 19.5855278,
+  "lng": -99.2831111,
+  "angulo": 360,
+  "norte": 58.5,
+  "fecha": "2026-11-20 15:22",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p210"
+   },
+   {
+    "a": "p212"
+   }
+  ],
+  "revisar": true
+ },
+ {
+  "id": "p212",
+  "nombre": "Punto 212",
+  "foto": "panoramas/IMG_20261120_152321_00_merged.jpg",
+  "lat": 19.5856389,
+  "lng": -99.2831389,
+  "angulo": 360,
+  "norte": 220.9,
+  "fecha": "2026-11-20 15:23",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p211"
+   },
+   {
+    "a": "p213"
+   }
+  ]
+ },
+ {
+  "id": "p213",
+  "nombre": "Punto 213",
+  "foto": "panoramas/IMG_20261120_152413_00_merged.jpg",
+  "lat": 19.5856111,
+  "lng": -99.28325,
+  "angulo": 360,
+  "norte": 106.3,
+  "fecha": "2026-11-20 15:24",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p212"
+   },
+   {
+    "a": "p214"
+   }
+  ]
+ },
+ {
+  "id": "p214",
+  "nombre": "Punto 214",
+  "foto": "panoramas/IMG_20261120_152518_00_merged.jpg",
+  "lat": 19.5856944,
+  "lng": -99.2831389,
+  "angulo": 360,
+  "norte": 124.4,
+  "fecha": "2026-11-20 15:25",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p213"
+   },
+   {
+    "a": "p215"
+   }
+  ],
+  "revisar": true
+ },
+ {
+  "id": "p215",
+  "nombre": "Punto 215",
+  "foto": "panoramas/IMG_20261120_152632_00_merged.jpg",
+  "lat": 19.5858611,
+  "lng": -99.2832778,
+  "angulo": 360,
+  "norte": 291.5,
+  "fecha": "2026-11-20 15:26",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p214"
+   },
+   {
+    "a": "p216"
+   }
+  ]
+ },
+ {
+  "id": "p216",
+  "nombre": "Punto 216",
+  "foto": "panoramas/IMG_20261120_152727_00_merged.jpg",
+  "lat": 19.5858889,
+  "lng": -99.2833333,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:27",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p215"
+   },
+   {
+    "a": "p217"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p217",
+  "nombre": "Punto 217",
+  "foto": "panoramas/IMG_20261120_152834_00_merged.jpg",
+  "lat": 19.586,
+  "lng": -99.2833056,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:28",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p216"
+   },
+   {
+    "a": "p218"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p218",
+  "nombre": "Punto 218",
+  "foto": "panoramas/IMG_20261120_153020_00_merged.jpg",
+  "lat": 19.5859722,
+  "lng": -99.28325,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:30",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p217"
+   },
+   {
+    "a": "p219"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p219",
+  "nombre": "Punto 219",
+  "foto": "panoramas/IMG_20261120_153220_00_merged.jpg",
+  "lat": 19.5859167,
+  "lng": -99.2833889,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:32",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p218"
+   },
+   {
+    "a": "p220"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p220",
+  "nombre": "Punto 220",
+  "foto": "panoramas/IMG_20261120_153352_00_merged.jpg",
+  "lat": 19.5859722,
+  "lng": -99.2833611,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:33",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p219"
+   },
+   {
+    "a": "p221"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p221",
+  "nombre": "Punto 221",
+  "foto": "panoramas/IMG_20261120_153610_00_merged.jpg",
+  "lat": 19.586,
+  "lng": -99.2832778,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:36",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p220"
+   },
+   {
+    "a": "p222"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p222",
+  "nombre": "Punto 222",
+  "foto": "panoramas/IMG_20261120_153719_00_merged.jpg",
+  "lat": 19.5859722,
+  "lng": -99.28325,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:37",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p221"
+   },
+   {
+    "a": "p223"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p223",
+  "nombre": "Punto 223",
+  "foto": "panoramas/IMG_20261120_153943_00_merged.jpg",
+  "lat": 19.5858889,
+  "lng": -99.2833889,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:39",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p222"
+   },
+   {
+    "a": "p224"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p224",
+  "nombre": "Punto 224",
+  "foto": "panoramas/IMG_20261120_154115_00_merged.jpg",
+  "lat": 19.5859722,
+  "lng": -99.2832778,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:41",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p223"
+   },
+   {
+    "a": "p225"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p225",
+  "nombre": "Punto 225",
+  "foto": "panoramas/IMG_20261120_154257_00_merged.jpg",
+  "lat": 19.5859444,
+  "lng": -99.2833333,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:42",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p224"
+   },
+   {
+    "a": "p226"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p226",
+  "nombre": "Punto 226",
+  "foto": "panoramas/IMG_20261120_154451_00_merged.jpg",
+  "lat": 19.5859167,
+  "lng": -99.2830833,
+  "angulo": 360,
+  "norte": 81.6,
+  "fecha": "2026-11-20 15:44",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p225"
+   },
+   {
+    "a": "p227"
+   }
+  ]
+ },
+ {
+  "id": "p227",
+  "nombre": "Punto 227",
+  "foto": "panoramas/IMG_20261120_154551_00_merged.jpg",
+  "lat": 19.5859722,
+  "lng": -99.2830833,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:45",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p226"
+   },
+   {
+    "a": "p228"
+   }
+  ]
+ },
+ {
+  "id": "p228",
+  "nombre": "Punto 228",
+  "foto": "panoramas/IMG_20261120_154651_00_merged.jpg",
+  "lat": 19.5860278,
+  "lng": -99.283,
+  "angulo": 360,
+  "norte": 146.7,
+  "fecha": "2026-11-20 15:46",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p227"
+   },
+   {
+    "a": "p229"
+   }
+  ]
+ },
+ {
+  "id": "p229",
+  "nombre": "Punto 229",
+  "foto": "panoramas/IMG_20261120_154807_00_merged.jpg",
+  "lat": 19.5859444,
+  "lng": -99.2830556,
+  "angulo": 360,
+  "norte": 275.6,
+  "fecha": "2026-11-20 15:48",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p228"
+   },
+   {
+    "a": "p230"
+   }
+  ]
+ },
+ {
+  "id": "p230",
+  "nombre": "Punto 230",
+  "foto": "panoramas/IMG_20261120_155025_00_merged.jpg",
+  "lat": 19.5855833,
+  "lng": -99.2835833,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:50",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p229"
+   },
+   {
+    "a": "p231"
+   },
+   {
+    "a": "p233"
+   },
+   {
+    "a": "p234"
+   }
+  ]
+ },
+ {
+  "id": "p231",
+  "nombre": "Punto 231",
+  "foto": "panoramas/IMG_20261120_155213_00_merged.jpg",
+  "lat": 19.5856944,
+  "lng": -99.2833889,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:52",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p230"
+   },
+   {
+    "a": "p232"
+   }
+  ]
+ },
+ {
+  "id": "p232",
+  "nombre": "Punto 232",
+  "foto": "panoramas/IMG_20261120_155335_00_merged.jpg",
+  "lat": 19.5856111,
+  "lng": -99.2835,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 15:53",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p231"
+   },
+   {
+    "a": "p233"
+   }
+  ]
+ },
+ {
+  "id": "p233",
+  "nombre": "Punto 233",
+  "foto": "panoramas/IMG_20261120_155418_00_merged.jpg",
+  "lat": 19.5855278,
+  "lng": -99.2835556,
+  "angulo": 360,
+  "norte": 345.2,
+  "fecha": "2026-11-20 15:54",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p232"
+   },
+   {
+    "a": "p234"
+   },
+   {
+    "a": "p230"
+   },
+   {
+    "a": "p028"
+   }
+  ]
+ },
+ {
+  "id": "p234",
+  "nombre": "Punto 234",
+  "foto": "panoramas/IMG_20261120_155542_00_merged.jpg",
+  "lat": 19.5855556,
+  "lng": -99.2836667,
+  "angulo": 360,
+  "norte": 21.7,
+  "fecha": "2026-11-20 15:55",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p233"
+   },
+   {
+    "a": "p235"
+   },
+   {
+    "a": "p230"
+   }
+  ]
+ },
+ {
+  "id": "p235",
+  "nombre": "Punto 235",
+  "foto": "panoramas/IMG_20261120_155647_00_merged.jpg",
+  "lat": 19.5854167,
+  "lng": -99.2838889,
+  "angulo": 360,
+  "norte": 23.5,
+  "fecha": "2026-11-20 15:56",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p234"
+   },
+   {
+    "a": "p236"
+   }
+  ]
+ },
+ {
+  "id": "p236",
+  "nombre": "Punto 236",
+  "foto": "panoramas/IMG_20261120_155742_00_merged.jpg",
+  "lat": 19.5853611,
+  "lng": -99.2836944,
+  "angulo": 360,
+  "norte": 24.6,
+  "fecha": "2026-11-20 15:57",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p235"
+   },
+   {
+    "a": "p237"
+   },
+   {
+    "a": "p027"
+   }
+  ]
+ },
+ {
+  "id": "p237",
+  "nombre": "Punto 237",
+  "foto": "panoramas/IMG_20261120_155903_00_merged.jpg",
+  "lat": 19.5854444,
+  "lng": -99.2838611,
+  "angulo": 360,
+  "norte": 181.3,
+  "fecha": "2026-11-20 15:59",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p236"
+   },
+   {
+    "a": "p238"
+   }
+  ]
+ },
+ {
+  "id": "p238",
+  "nombre": "Punto 238",
+  "foto": "panoramas/IMG_20261120_160007_00_merged.jpg",
+  "lat": 19.5853056,
+  "lng": -99.2838056,
+  "angulo": 360,
+  "norte": 105.4,
+  "fecha": "2026-11-20 16:00",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p237"
+   },
+   {
+    "a": "p239"
+   }
+  ]
+ },
+ {
+  "id": "p239",
+  "nombre": "Punto 239",
+  "foto": "panoramas/IMG_20261120_160115_00_merged.jpg",
+  "lat": 19.5853333,
+  "lng": -99.2841667,
+  "angulo": 360,
+  "norte": 337.9,
+  "fecha": "2026-11-20 16:01",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p238"
+   },
+   {
+    "a": "p240"
+   }
+  ]
+ },
+ {
+  "id": "p240",
+  "nombre": "Punto 240",
+  "foto": "panoramas/IMG_20261120_160230_00_merged.jpg",
+  "lat": 19.5853333,
+  "lng": -99.2842778,
+  "angulo": 360,
+  "norte": 356.7,
+  "fecha": "2026-11-20 16:02",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p239"
+   },
+   {
+    "a": "p241"
+   }
+  ],
+  "revisar": true
+ },
+ {
+  "id": "p241",
+  "nombre": "Punto 241",
+  "foto": "panoramas/IMG_20261120_160427_00_merged.jpg",
+  "lat": 19.5855,
+  "lng": -99.284,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:04",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p240"
+   },
+   {
+    "a": "p242"
+   }
+  ]
+ },
+ {
+  "id": "p242",
+  "nombre": "Punto 242",
+  "foto": "panoramas/IMG_20261120_160543_00_merged.jpg",
+  "lat": 19.5856389,
+  "lng": -99.2840556,
+  "angulo": 360,
+  "norte": 302.6,
+  "fecha": "2026-11-20 16:05",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p241"
+   },
+   {
+    "a": "p243"
+   }
+  ],
+  "revisar": true
+ },
+ {
+  "id": "p243",
+  "nombre": "Punto 243",
+  "foto": "panoramas/IMG_20261120_160714_00_merged.jpg",
+  "lat": 19.5855556,
+  "lng": -99.284,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:07",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p242"
+   },
+   {
+    "a": "p244"
+   }
+  ]
+ },
+ {
+  "id": "p244",
+  "nombre": "Punto 244",
+  "foto": "panoramas/IMG_20261120_160844_00_merged.jpg",
+  "lat": 19.5857222,
+  "lng": -99.2841389,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:08",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p243"
+   },
+   {
+    "a": "p245"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p245",
+  "nombre": "Punto 245",
+  "foto": "panoramas/IMG_20261120_161025_00_merged.jpg",
+  "lat": 19.58575,
+  "lng": -99.2841944,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:10",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p244"
+   },
+   {
+    "a": "p246"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p246",
+  "nombre": "Punto 246",
+  "foto": "panoramas/IMG_20261120_161251_00_merged.jpg",
+  "lat": 19.5857222,
+  "lng": -99.2841944,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:12",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p245"
+   },
+   {
+    "a": "p247"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p247",
+  "nombre": "Punto 247",
+  "foto": "panoramas/IMG_20261120_161622_00_merged.jpg",
+  "lat": 19.5857222,
+  "lng": -99.2843056,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:16",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p246"
+   },
+   {
+    "a": "p248"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p248",
+  "nombre": "Punto 248",
+  "foto": "panoramas/IMG_20261120_161720_00_merged.jpg",
+  "lat": 19.5857222,
+  "lng": -99.2843056,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:17",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p247"
+   },
+   {
+    "a": "p249"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p249",
+  "nombre": "Punto 249",
+  "foto": "panoramas/IMG_20261120_161929_00_merged.jpg",
+  "lat": 19.5856667,
+  "lng": -99.2842778,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:19",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p248"
+   },
+   {
+    "a": "p250"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p250",
+  "nombre": "Punto 250",
+  "foto": "panoramas/IMG_20261120_162036_00_merged.jpg",
+  "lat": 19.5856389,
+  "lng": -99.2843333,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:20",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p249"
+   },
+   {
+    "a": "p251"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p251",
+  "nombre": "Punto 251",
+  "foto": "panoramas/IMG_20261120_162304_00_merged.jpg",
+  "lat": 19.5858056,
+  "lng": -99.2840833,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:23",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p250"
+   },
+   {
+    "a": "p252"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p252",
+  "nombre": "Punto 252",
+  "foto": "panoramas/IMG_20261120_162408_00_merged.jpg",
+  "lat": 19.5858056,
+  "lng": -99.2840833,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:24",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p251"
+   },
+   {
+    "a": "p253"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p253",
+  "nombre": "Punto 253",
+  "foto": "panoramas/IMG_20261120_162546_00_merged.jpg",
+  "lat": 19.5858056,
+  "lng": -99.2841667,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:25",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p252"
+   },
+   {
+    "a": "p254"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p254",
+  "nombre": "Punto 254",
+  "foto": "panoramas/IMG_20261120_162710_00_merged.jpg",
+  "lat": 19.5858056,
+  "lng": -99.2841111,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:27",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p253"
+   },
+   {
+    "a": "p255"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p255",
+  "nombre": "Punto 255",
+  "foto": "panoramas/IMG_20261120_162822_00_merged.jpg",
+  "lat": 19.5858056,
+  "lng": -99.2841111,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:28",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p254"
+   },
+   {
+    "a": "p256"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p256",
+  "nombre": "Punto 256",
+  "foto": "panoramas/IMG_20261120_162921_00_merged.jpg",
+  "lat": 19.5857778,
+  "lng": -99.2841111,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:29",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p255"
+   },
+   {
+    "a": "p257"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p257",
+  "nombre": "Punto 257",
+  "foto": "panoramas/IMG_20261120_163058_00_merged.jpg",
+  "lat": 19.5858333,
+  "lng": -99.2840278,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:30",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p256"
+   },
+   {
+    "a": "p258"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p258",
+  "nombre": "Punto 258",
+  "foto": "panoramas/IMG_20261120_163206_00_merged.jpg",
+  "lat": 19.5857778,
+  "lng": -99.2842222,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:32",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p257"
+   },
+   {
+    "a": "p259"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p259",
+  "nombre": "Punto 259",
+  "foto": "panoramas/IMG_20261120_163315_00_merged.jpg",
+  "lat": 19.5856944,
+  "lng": -99.2842222,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:33",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p258"
+   },
+   {
+    "a": "p260"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p260",
+  "nombre": "Punto 260",
+  "foto": "panoramas/IMG_20261120_163437_00_merged.jpg",
+  "lat": 19.5857222,
+  "lng": -99.28425,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:34",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p259"
+   },
+   {
+    "a": "p261"
+   }
+  ],
+  "interior": true
+ },
+ {
+  "id": "p261",
+  "nombre": "Punto 261",
+  "foto": "panoramas/IMG_20261120_163748_00_merged.jpg",
+  "lat": 19.5856667,
+  "lng": -99.2839444,
+  "angulo": 360,
+  "norte": null,
+  "fecha": "2026-11-20 16:37",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p260"
+   },
+   {
+    "a": "p096"
    }
   ]
  }
