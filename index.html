@@ -162,6 +162,11 @@
   <div class="e-ayuda">Mueve la barra hasta que las flechas apunten a los caminos reales.</div>
   <div class="e-fila"><b>Flechas</b></div>
   <div id="e-flechas"></div>
+  <div class="e-fila">
+    <button id="e-add">＋ Agregar flecha</button>
+    <input id="e-num" type="number" min="1" placeholder="Nº punto" style="width:80px">
+    <button id="e-add-num">Agregar</button>
+  </div>
   <div class="e-ayuda" id="e-msg">Arrastra el punto dorado del mapa si la ubicación está mal.</div>
   <div class="e-fila">
     <button id="e-ant">◀ Anterior</button><button id="e-sig">Siguiente ▶</button>
@@ -331,16 +336,25 @@ L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/
 L.control.zoom({ position: 'topright' }).addTo(mapa);
 
 const lineas = [];
-PUNTOS.forEach(p => (p.caminos || []).forEach(c => {
-  const d = porId[c.a];
-  if (d && p.lat != null && d.lat != null && p.id < d.id) lineas.push(L.polyline([[p.lat, p.lng], [d.lat, d.lng]], { color: '#CA9E52', weight: 4, opacity: .9 }).addTo(mapa));
-}));
+function dibujarLineas() {
+  lineas.splice(0).forEach(l => l.remove());
+  const hechas = new Set();
+  PUNTOS.forEach(p => (p.caminos || []).forEach(c => {
+    const d = porId[c.a], k = [p.id, c.a].sort().join('|');
+    if (d && p.lat != null && d.lat != null && !hechas.has(k)) {
+      hechas.add(k);
+      lineas.push(L.polyline([[p.lat, p.lng], [d.lat, d.lng]], { color: '#CA9E52', weight: 4, opacity: .9 }).addTo(mapa));
+    }
+  }));
+}
+var modoAgregar = false;
+dibujarLineas();
 const marcadores = {};
 PUNTOS.forEach(p => {
   if (p.lat == null || p.lng == null) return;
   marcadores[p.id] = L.marker([p.lat, p.lng], { icon: L.divIcon({ className: '', html: '<div class="pt"></div>', iconSize: [14, 14] }) })
     .addTo(mapa).bindTooltip(p.nombre, { direction: 'top' })
-    .on('click', () => irA(p.id));
+    .on('click', () => modoAgregar ? agregarHacia(p.id) : irA(p.id));
 });
 const conUbicacion = PUNTOS.filter(p => p.lat != null && p.lng != null);
 if (conUbicacion.length) mapa.fitBounds(L.latLngBounds(conUbicacion.map(p => [p.lat, p.lng])).pad(0.3), { maxZoom: 19 });
@@ -408,9 +422,21 @@ function clicEnFoto(e) {
   fijando.yaw = normal(yaw); fijando = null;
   refrescarFlechas(); editorMostrar(); autoguardar();
 }
+function agregarHacia(id) {
+  const p = porId[actual], d = porId[id];
+  modoAgregar = false; $('e-add').classList.remove('on');
+  if (!p || !d) { $('e-msg').textContent = 'Ese punto no existe.'; return; }
+  if (id === p.id) { $('e-msg').textContent = 'No puedes conectar un punto consigo mismo.'; return; }
+  if (p.caminos.some(c => c.a === id)) { $('e-msg').textContent = 'Ya hay una flecha hacia ' + d.nombre + '.'; return; }
+  p.caminos.push({ a: id });
+  if (!d.caminos.some(c => c.a === p.id)) d.caminos.push({ a: p.id });   // y la de regreso
+  recalcular(d); refrescarFlechas(); dibujarLineas(); editorMostrar(); autoguardar();
+  $('e-msg').textContent = 'Flecha agregada hacia ' + d.nombre + ' (y la de regreso). Si no apunta bien, usa "Fijar con clic".';
+}
 function quitarCamino(p, id) {
   p.caminos = p.caminos.filter(c => c.a !== id);
   const d = porId[id]; if (d) d.caminos = d.caminos.filter(c => c.a !== p.id);
+  dibujarLineas();
 }
 function irVecino(paso) {
   const i = PUNTOS.findIndex(p => p.id === actual);
@@ -460,6 +486,15 @@ if (EDITAR) {
     if (b.dataset.acc === 'auto') { delete c.yaw; refrescarFlechas(); autoguardar(); }
     if (b.dataset.acc === 'quitar' && confirm('¿Quitar la flecha hacia ' + (porId[c.a]?.nombre || c.a) + ' (y la de regreso)?')) { quitarCamino(p, c.a); refrescarFlechas(); autoguardar(); }
     editorMostrar();
+  };
+  $('e-add').onclick = () => {
+    modoAgregar = !modoAgregar; $('e-add').classList.toggle('on', modoAgregar);
+    $('e-msg').textContent = modoAgregar ? 'Toca en el mapa el punto al que debe llevar la flecha (puedes agrandar el mapa).' : '';
+  };
+  $('e-add-num').onclick = () => {
+    const n = parseInt($('e-num').value, 10);
+    if (n > 0) agregarHacia('p' + String(n).padStart(3, '0'));
+    $('e-num').value = '';
   };
   $('e-ant').onclick = () => irVecino(-1);
   $('e-sig').onclick = () => irVecino(1);
