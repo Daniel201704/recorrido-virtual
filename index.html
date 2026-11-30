@@ -61,7 +61,20 @@
   .pt.actual { background: var(--oro); width: 18px; height: 18px; }
 
   /* Modo edición */
-  #editor { position: absolute; right: 12px; bottom: 12px; z-index: 1000; background: #fffbe6; border: 2px solid #f9ab00; border-radius: 10px; padding: 10px 14px; font: 13px/1.5 Consolas, monospace; max-width: 320px; display: none; }
+  #editor { position: absolute; right: 12px; bottom: 12px; z-index: 1002; background: #fffbe6; border: 2px solid #f9ab00; border-radius: 10px; padding: 10px 12px; font: 13px/1.45 "DM Sans", "Segoe UI", Arial, sans-serif; width: 320px; max-height: calc(100vh - 140px); overflow-y: auto; display: none; }
+  #editor .e-tit { font-weight: 700; margin-bottom: 6px; }
+  #editor label { display: block; font-weight: 600; margin-bottom: 4px; }
+  #editor input:not([type=range]), #editor textarea { width: 100%; font: inherit; padding: 4px 6px; border: 1px solid #ccc; border-radius: 6px; font-weight: 400; }
+  #editor input[type=range] { width: 100%; }
+  #editor .e-fila { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin: 4px 0; }
+  #editor button { font: inherit; font-size: 12px; padding: 3px 7px; border: 1px solid #bbb; border-radius: 6px; background: #fff; cursor: pointer; }
+  #editor button.on { background: #f9ab00; border-color: #f9ab00; }
+  #editor .e-principal { width: 100%; margin-top: 6px; padding: 8px; background: var(--verde); color: #fff; border: 0; font-weight: 600; font-size: 13px; }
+  #editor .e-ayuda { color: #6b5a00; font-size: 12px; margin: 2px 0 6px; }
+  #editor .fl { display: flex; gap: 4px; align-items: center; margin: 2px 0; font-size: 12px; }
+  #editor .fl span { flex: 1; }
+  .e-pend { color: #c5221f; font-weight: 700; } .e-listo { color: #188038; font-weight: 700; }
+  body.editando #instalar, body.editando #ios { display: none !important; }
   #aviso { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; color: #fff; text-align: center; padding: 24px; z-index: 900; }
 
   /* Controles de Pannellum a la derecha y sin su título (ya está en la tarjeta) */
@@ -136,9 +149,25 @@
 </div>
 <button id="instalar">📲 Instalar app</button>
 <div id="ios">📲 Para instalar: toca <b>Compartir</b> y luego <b>“Agregar a pantalla de inicio”</b>. <a href="#" id="ios-x">Cerrar</a></div>
-<div id="editor"><b>Modo edición</b><br>
-  Clic en la foto → <span id="e-foto">yaw de la flecha</span><br>
-  Clic en el mapa → <span id="e-mapa">lat, lng del punto</span>
+<div id="editor">
+  <div class="e-tit">Modo edición · <span id="e-id"></span> <span id="e-estado"></span></div>
+  <label>Nombre<input id="e-nombre"></label>
+  <label>Descripción<textarea id="e-desc" rows="2"></textarea></label>
+  <div class="e-fila"><b>Orientación</b> <span id="e-norte"></span></div>
+  <input id="e-giro" type="range" min="-180" max="180" step="1">
+  <div class="e-fila">
+    <button data-g="-10">−10°</button><button data-g="-1">−1°</button><button data-g="1">+1°</button><button data-g="10">+10°</button>
+    <button id="e-ok">✔ Orientada</button>
+  </div>
+  <div class="e-ayuda">Mueve la barra hasta que las flechas apunten a los caminos reales.</div>
+  <div class="e-fila"><b>Flechas</b></div>
+  <div id="e-flechas"></div>
+  <div class="e-ayuda" id="e-msg">Arrastra el punto dorado del mapa si la ubicación está mal.</div>
+  <div class="e-fila">
+    <button id="e-ant">◀ Anterior</button><button id="e-sig">Siguiente ▶</button>
+    <button id="e-pend">Próximo sin orientar</button>
+  </div>
+  <button id="e-bajar" class="e-principal">⬇ Descargar datos.js</button>
 </div>
 
 <script>
@@ -174,14 +203,32 @@ window.addEventListener('resize', () => {
 });
 
 function crearFlecha(div, texto) {
-  div.innerHTML = ICONO_FLECHA + '<span class="etq">' + texto + '</span>';
+  div.innerHTML = ICONO_FLECHA + (texto ? '<span class="etq">' + texto + '</span>' : '');
 }
+
+// ---------- Flechas: se calculan con GPS (lat/lng) y la orientación de cada foto ----------
+function rumbo(a, b) {
+  const r = Math.PI / 180;
+  const y = (b.lng - a.lng) * Math.cos(a.lat * r), x = b.lat - a.lat;
+  return Math.atan2(y, x) / r;
+}
+const normal = y => { y = ((y + 180) % 360 + 360) % 360 - 180; return Math.round(y * 10) / 10; };
+function recalcular(p) {
+  (p.caminos || []).forEach(c => {
+    const d = porId[c.a];
+    if (c.yaw != null) c._yaw = c.yaw;                      // flecha fijada a mano
+    else if (d && p.lat != null && d.lat != null) c._yaw = normal(rumbo(p, d) - (p.norte || 0));
+    else c._yaw = 0;
+  });
+}
+PUNTOS.forEach(recalcular);
+const nombreVisible = n => /^Punto \d+$/.test(n) ? '' : n;
 
 function configEscena(p, aspecto) {
   const haov = Math.min(p.angulo || 180, 360);
   const vaov = Math.min(haov * aspecto, 180);
   const pitchFlecha = -Math.min(vaov / 2 * 0.55, 25);
-  const maxH = Math.min(haov, hfovQueCabe(vaov));
+  const maxH = Math.min(haov, hfovQueCabe(vaov), 120);
   return {
     title: p.nombre,
     type: 'equirectangular',
@@ -193,10 +240,11 @@ function configEscena(p, aspecto) {
     avoidShowingBackground: true,
     hotSpots: (p.caminos || []).filter(c => porId[c.a]).map(c => ({
       pitch: c.pitch ?? pitchFlecha,
-      yaw: c.yaw,
+      yaw: c._yaw,
+      id: 'h_' + c.a,
       cssClass: 'flecha',
       createTooltipFunc: crearFlecha,
-      createTooltipArgs: porId[c.a].nombre,
+      createTooltipArgs: nombreVisible(porId[c.a].nombre),
       clickHandlerFunc: (e, id) => caminar(id),
       clickHandlerArgs: c.a
     }))
@@ -216,14 +264,14 @@ function caminar(id) {
   caminando = true;
   const destinoHfov = Math.max(viewer.getHfovBounds ? viewer.getHfovBounds()[0] : 30, viewer.getHfov() * 0.55);
   const desde = actual;
-  viewer.lookAt(0, c.yaw, destinoHfov, 650, () => { caminando = false; irA(id, null, desde); });
+  viewer.lookAt(0, c._yaw, destinoHfov, 650, () => { caminando = false; irA(id, null, desde); });
 }
 
 // Al llegar, mirar "hacia adelante": del lado contrario a la flecha que regresa
 function yawDeEntrada(p, desde, hfov, haov) {
   const regreso = desde && (p.caminos || []).find(c => c.a === desde);
   if (!regreso) return 0;
-  let y = regreso.yaw + 180;
+  let y = regreso._yaw + 180;
   while (y > 180) y -= 360;
   while (y < -180) y += 360;
   if (haov >= 360) return y;
@@ -243,11 +291,7 @@ async function irA(id, profesor, desde) {
         scenes: { [id]: cfg },
         hotSpotDebug: EDITAR
       });
-      viewer.on('mousedown', e => {
-        if (!EDITAR) return;
-        const [pitch, yaw] = viewer.mouseEventToCoords(e);
-        document.getElementById('e-foto').textContent = 'yaw: ' + yaw.toFixed(0) + '  (pitch: ' + pitch.toFixed(0) + ')';
-      });
+      viewer.on('mousedown', e => { if (EDITAR) clicEnFoto(e); });
     } else if (actual !== id) {
       if (!viewer.getConfig().scenes || !(id in (viewer.getConfig().scenes || {}))) {
         try { viewer.addScene(id, cfg); } catch (e) {}
@@ -258,6 +302,7 @@ async function irA(id, profesor, desde) {
     document.getElementById('aviso').style.display = 'none';
     mostrarTarjeta(p, profesor);
     pintarMapa();
+    if (EDITAR) editorMostrar();
   } catch (err) {
     const a = document.getElementById('aviso');
     a.innerHTML = '<div><h2>Falta la foto de “' + p.nombre + '”</h2><p>' + err.message + '</p></div>';
@@ -318,10 +363,122 @@ document.getElementById('ampliar').onclick = () => {
   setTimeout(() => mapa.invalidateSize(), 250);
 };
 
+// ---------- Modo edición (abrir con ?editar al final de la dirección) ----------
+const $ = id => document.getElementById(id);
+let fijando = null;   // flecha esperando un clic en la foto
+const leerLS = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const guardarLS = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const CLAVE = 'recorrido_edicion_' + (typeof VERSION_DATOS !== 'undefined' ? VERSION_DATOS : '');
+function autoguardar() { guardarLS(CLAVE, JSON.stringify(PUNTOS.map(p => ({ id: p.id, nombre: p.nombre, descripcion: p.descripcion, norte: p.norte, orientada: p.orientada, lat: p.lat, lng: p.lng, caminos: p.caminos.map(c => ({ a: c.a, yaw: c.yaw })) })))); }
+function refrescarFlechas() {
+  const p = porId[actual]; if (!p || !viewer) return;
+  recalcular(p);
+  p.caminos.forEach(c => { try { viewer.removeHotSpot('h_' + c.a); } catch (e) {} });
+  const cfg = configEscena(p, medidas[p.id] || 0.5);
+  cfg.hotSpots.forEach(h => viewer.addHotSpot(h));
+}
+function editorMostrar() {
+  const p = porId[actual]; if (!p) return;
+  $('e-id').textContent = p.id + ' · ' + (p.fecha || '') + (p.interior ? ' · interior' : '');
+  $('e-estado').innerHTML = p.norte == null ? '<span class="e-pend">sin orientar</span>' : (p.orientada ? '<span class="e-listo">✔ revisada</span>' : (p.revisar || p.interior ? '<span class="e-pend">automática, revisar</span>' : '<span>(automática)</span>'));
+  $('e-nombre').value = p.nombre || '';
+  $('e-desc').value = p.descripcion || '';
+  $('e-giro').value = Math.round(normal(p.norte || 0));
+  $('e-norte').textContent = p.norte == null ? '—' : Math.round(((p.norte % 360) + 360) % 360) + '°';
+  $('e-ok').classList.toggle('on', !!p.orientada);
+  $('e-flechas').innerHTML = p.caminos.map((c, i) => {
+    const d = porId[c.a];
+    return '<div class="fl"><span>→ ' + (d ? d.nombre : c.a) + (c.yaw != null ? ' <b>(fija)</b>' : '') + '</span>' +
+      '<button data-i="' + i + '" data-acc="ver">Ver</button>' +
+      '<button data-i="' + i + '" data-acc="fijar" class="' + (fijando === c ? 'on' : '') + '">Fijar con clic</button>' +
+      (c.yaw != null ? '<button data-i="' + i + '" data-acc="auto">Auto</button>' : '') +
+      '<button data-i="' + i + '" data-acc="quitar" title="Quitar flecha">✕</button></div>';
+  }).join('') || '<i>Sin flechas</i>';
+  Object.values(marcadores).forEach(m => m.dragging && m.dragging.disable());
+  const m = marcadores[p.id]; if (m && m.dragging) m.dragging.enable();
+}
+function cambiarNorte(v) {
+  const p = porId[actual]; if (!p) return;
+  p.norte = ((v % 360) + 360) % 360;
+  refrescarFlechas(); editorMostrar(); autoguardar();
+}
+function clicEnFoto(e) {
+  if (!fijando) return;
+  const [, yaw] = viewer.mouseEventToCoords(e);
+  fijando.yaw = normal(yaw); fijando = null;
+  refrescarFlechas(); editorMostrar(); autoguardar();
+}
+function quitarCamino(p, id) {
+  p.caminos = p.caminos.filter(c => c.a !== id);
+  const d = porId[id]; if (d) d.caminos = d.caminos.filter(c => c.a !== p.id);
+}
+function irVecino(paso) {
+  const i = PUNTOS.findIndex(p => p.id === actual);
+  irA(PUNTOS[(i + paso + PUNTOS.length) % PUNTOS.length].id);
+}
+function descargar() {
+  const limpio = PUNTOS.map(p => {
+    const o = { id: p.id, nombre: p.nombre, foto: p.foto, lat: p.lat, lng: p.lng, angulo: p.angulo, norte: p.norte == null ? null : Math.round(p.norte * 10) / 10 };
+    if (p.orientada) o.orientada = true; else if (p.revisar) o.revisar = true;
+    if (p.interior) o.interior = true;
+    o.fecha = p.fecha; o.descripcion = p.descripcion || '';
+    o.caminos = p.caminos.map(c => c.yaw != null ? { a: c.a, yaw: c.yaw } : { a: c.a });
+    return o;
+  });
+  const texto = '// Recorrido 360 · editado el ' + new Date().toLocaleString('es-MX') + '\n' +
+    '// norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.\n' +
+    '// Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.\n' +
+    "const VERSION_DATOS = '" + Date.now() + "';\n" +
+    "const INICIO = '" + (typeof INICIO !== 'undefined' ? INICIO : PUNTOS[0].id) + "';\n" +
+    'const PUNTOS = ' + JSON.stringify(limpio, null, 1) + ';\n\nconst PROFESORES = ' + JSON.stringify(PROFESORES, null, 1) + ';\n';
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([texto], { type: 'text/javascript' }));
+  a.download = 'datos.js'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
 if (EDITAR) {
-  document.getElementById('editor').style.display = 'block';
-  mapa.on('click', e => {
-    document.getElementById('e-mapa').textContent = 'lat: ' + e.latlng.lat.toFixed(6) + ', lng: ' + e.latlng.lng.toFixed(6);
+  document.body.classList.add('editando');
+  $('editor').style.display = 'block';
+  // recuperar cambios sin descargar
+  try {
+    const g = JSON.parse(leerLS(CLAVE) || 'null');
+    if (g && confirm('Hay cambios del modo edición guardados en este navegador. ¿Recuperarlos?')) {
+      g.forEach(x => { const p = porId[x.id]; if (!p) return; Object.assign(p, { nombre: x.nombre, descripcion: x.descripcion, norte: x.norte, orientada: x.orientada, lat: x.lat, lng: x.lng, caminos: x.caminos }); });
+      PUNTOS.forEach(recalcular);
+    }
+  } catch (e) {}
+  $('e-nombre').oninput = e => { porId[actual].nombre = e.target.value; mostrarTarjeta(porId[actual]); autoguardar(); };
+  $('e-desc').oninput = e => { porId[actual].descripcion = e.target.value; mostrarTarjeta(porId[actual]); autoguardar(); };
+  $('e-giro').oninput = e => cambiarNorte(+e.target.value);
+  document.querySelectorAll('#editor [data-g]').forEach(b => b.onclick = () => cambiarNorte((porId[actual].norte || 0) + (+b.dataset.g)));
+  $('e-ok').onclick = () => { const p = porId[actual]; if (p.norte == null) p.norte = 0; p.orientada = !p.orientada; editorMostrar(); autoguardar(); };
+  $('e-flechas').onclick = e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const p = porId[actual], c = p.caminos[+b.dataset.i];
+    if (b.dataset.acc === 'ver') viewer.lookAt(-20, c._yaw, viewer.getHfov(), 400);
+    if (b.dataset.acc === 'fijar') { fijando = fijando === c ? null : c; $('e-msg').textContent = fijando ? 'Ahora haz clic en la foto donde debe ir esa flecha.' : ''; }
+    if (b.dataset.acc === 'auto') { delete c.yaw; refrescarFlechas(); autoguardar(); }
+    if (b.dataset.acc === 'quitar' && confirm('¿Quitar la flecha hacia ' + (porId[c.a]?.nombre || c.a) + ' (y la de regreso)?')) { quitarCamino(p, c.a); refrescarFlechas(); autoguardar(); }
+    editorMostrar();
+  };
+  $('e-ant').onclick = () => irVecino(-1);
+  $('e-sig').onclick = () => irVecino(1);
+  $('e-pend').onclick = () => {
+    const i = PUNTOS.findIndex(p => p.id === actual);
+    for (let k = 1; k <= PUNTOS.length; k++) {
+      const p = PUNTOS[(i + k) % PUNTOS.length];
+      if (!p.orientada && (p.norte == null || p.interior || p.revisar)) { irA(p.id); return; }
+    }
+    alert('¡Todos los puntos están orientados!');
+  };
+  $('e-bajar').onclick = descargar;
+  Object.entries(marcadores).forEach(([id, m]) => {
+    m.options.draggable = true;
+    m.on('dragend', () => {
+      const p = porId[id], ll = m.getLatLng();
+      p.lat = +ll.lat.toFixed(7); p.lng = +ll.lng.toFixed(7);
+      PUNTOS.forEach(recalcular); refrescarFlechas(); autoguardar();
+    });
   });
 }
 
@@ -411,7 +568,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && bienvenida
 if (!leer('recorrido_visto')) abrirAyuda();
 
 // ---------- Inicio ----------
-irA(PUNTOS[0].id);
+irA(typeof INICIO !== 'undefined' && porId[INICIO] ? INICIO : PUNTOS[0].id);
 </script>
 </body>
 </html>
