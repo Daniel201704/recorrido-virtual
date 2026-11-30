@@ -1,7 +1,7 @@
-// Recorrido 360 · actualizado el 30/11/2026 14:48 (se agregaron las fotos del 20 de noviembre)
+// Recorrido 360 · flechas quitadas el 30/11/2026 14:56 para agregarlas a mano en ?editar
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
-const VERSION_DATOS = '202611301448';
+const VERSION_DATOS = '202611301456';
 const INICIO = 'p018';
 const PUNTOS = [
  {
@@ -16,11 +16,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:13",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p002"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p002",
@@ -34,14 +30,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:19",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p003"
-   },
-   {
-    "a": "p001"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p003",
@@ -55,14 +44,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:22",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p002"
-   },
-   {
-    "a": "p004"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p004",
@@ -76,14 +58,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:26",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p005"
-   },
-   {
-    "a": "p003"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p005",
@@ -97,14 +72,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:28",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p004"
-   },
-   {
-    "a": "p006"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p006",
@@ -118,14 +86,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:30",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p007"
-   },
-   {
-    "a": "p005"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p007",
@@ -139,14 +100,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:32",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p006"
-   },
-   {
-    "a": "p008"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p008",
@@ -160,14 +114,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:39",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p009"
-   },
-   {
-    "a": "p007"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p009",
@@ -181,14 +128,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:44",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p008"
-   },
-   {
-    "a": "p010"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p010",
@@ -202,14 +142,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:53",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p011"
-   },
-   {
-    "a": "p009"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p011",
@@ -223,14 +156,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:53",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p010"
-   },
-   {
-    "a": "p012"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p012",
@@ -244,14 +170,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:56",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p011"
-   },
-   {
-    "a": "p013"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p013",
@@ -265,14 +184,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 12:59",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p012"
-   },
-   {
-    "a": "p014"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p014",
@@ -286,14 +198,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:00",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p013"
-   },
-   {
-    "a": "p015"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p015",
@@ -307,14 +212,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:03",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p016"
-   },
-   {
-    "a": "p014"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p016",
@@ -328,14 +226,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:06",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p017"
-   },
-   {
-    "a": "p015"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p017",
@@ -349,17 +240,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:07",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p016"
-   },
-   {
-    "a": "p018"
-   },
-   {
-    "a": "p156"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p018",
@@ -373,17 +254,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:08",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p019"
-   },
-   {
-    "a": "p017"
-   },
-   {
-    "a": "p147"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p019",
@@ -397,14 +268,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:11",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p020"
-   },
-   {
-    "a": "p018"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p020",
@@ -418,17 +282,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:13",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p019"
-   },
-   {
-    "a": "p021"
-   },
-   {
-    "a": "p192"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p021",
@@ -442,14 +296,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:15",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p020"
-   },
-   {
-    "a": "p022"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p022",
@@ -463,17 +310,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:17",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p023"
-   },
-   {
-    "a": "p021"
-   },
-   {
-    "a": "p146"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p023",
@@ -487,14 +324,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:19",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p024"
-   },
-   {
-    "a": "p022"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p024",
@@ -508,14 +338,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:20",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p025"
-   },
-   {
-    "a": "p023"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p025",
@@ -529,14 +352,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:22",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p026"
-   },
-   {
-    "a": "p024"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p026",
@@ -550,14 +366,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:23",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p025"
-   },
-   {
-    "a": "p027"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p027",
@@ -571,17 +380,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:25",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p026"
-   },
-   {
-    "a": "p028"
-   },
-   {
-    "a": "p236"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p028",
@@ -595,20 +394,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:27",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p029"
-   },
-   {
-    "a": "p027"
-   },
-   {
-    "a": "p094"
-   },
-   {
-    "a": "p233"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p029",
@@ -622,14 +408,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:28",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p030"
-   },
-   {
-    "a": "p028"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p030",
@@ -643,14 +422,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:29",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p029"
-   },
-   {
-    "a": "p031"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p031",
@@ -664,14 +436,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-07 13:31",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p030"
-   },
-   {
-    "a": "p032"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p032",
@@ -685,14 +450,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:33",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p033"
-   },
-   {
-    "a": "p031"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p033",
@@ -706,14 +464,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:34",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p034"
-   },
-   {
-    "a": "p032"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p034",
@@ -727,14 +478,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:36",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p035"
-   },
-   {
-    "a": "p033"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p035",
@@ -748,14 +492,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:37",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p034"
-   },
-   {
-    "a": "p036"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p036",
@@ -769,14 +506,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 13:38",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p035"
-   },
-   {
-    "a": "p037"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p037",
@@ -790,14 +520,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:37",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p038"
-   },
-   {
-    "a": "p036"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p038",
@@ -811,14 +534,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:38",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p039"
-   },
-   {
-    "a": "p037"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p039",
@@ -832,14 +548,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-07 14:39",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p038"
-   },
-   {
-    "a": "p040"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p040",
@@ -853,14 +562,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:41",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p039"
-   },
-   {
-    "a": "p041"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p041",
@@ -874,17 +576,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:42",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p042"
-   },
-   {
-    "a": "p040"
-   },
-   {
-    "a": "p168"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p042",
@@ -898,14 +590,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:43",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p043"
-   },
-   {
-    "a": "p041"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p043",
@@ -919,17 +604,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:45",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p044"
-   },
-   {
-    "a": "p042"
-   },
-   {
-    "a": "p046"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p044",
@@ -943,14 +618,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:46",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p043"
-   },
-   {
-    "a": "p045"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p045",
@@ -964,17 +632,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:47",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p044"
-   },
-   {
-    "a": "p046"
-   },
-   {
-    "a": "p042"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p046",
@@ -988,14 +646,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:47",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p045"
-   },
-   {
-    "a": "p047"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p047",
@@ -1009,14 +660,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:49",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p048"
-   },
-   {
-    "a": "p046"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p048",
@@ -1030,14 +674,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:50",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p049"
-   },
-   {
-    "a": "p047"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p049",
@@ -1051,14 +688,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:52",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p050"
-   },
-   {
-    "a": "p048"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p050",
@@ -1072,14 +702,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:53",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p049"
-   },
-   {
-    "a": "p051"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p051",
@@ -1093,14 +716,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:54",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p050"
-   },
-   {
-    "a": "p052"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p052",
@@ -1114,14 +730,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:56",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p053"
-   },
-   {
-    "a": "p051"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p053",
@@ -1135,11 +744,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-07 14:57",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p052"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p054",
@@ -1153,11 +758,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:17",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p055"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p055",
@@ -1171,14 +772,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:20",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p054"
-   },
-   {
-    "a": "p056"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p056",
@@ -1192,14 +786,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-21 11:22",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p055"
-   },
-   {
-    "a": "p057"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p057",
@@ -1213,14 +800,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:23",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p058"
-   },
-   {
-    "a": "p056"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p058",
@@ -1234,14 +814,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:24",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p057"
-   },
-   {
-    "a": "p059"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p059",
@@ -1255,14 +828,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:25",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p058"
-   },
-   {
-    "a": "p060"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p060",
@@ -1276,14 +842,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:26",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p061"
-   },
-   {
-    "a": "p059"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p061",
@@ -1297,14 +856,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:28",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p062"
-   },
-   {
-    "a": "p060"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p062",
@@ -1318,14 +870,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:29",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p061"
-   },
-   {
-    "a": "p063"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p063",
@@ -1339,14 +884,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:30",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p064"
-   },
-   {
-    "a": "p062"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p064",
@@ -1360,14 +898,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:31",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p065"
-   },
-   {
-    "a": "p063"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p065",
@@ -1381,14 +912,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:32",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p064"
-   },
-   {
-    "a": "p066"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p066",
@@ -1402,14 +926,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:34",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p065"
-   },
-   {
-    "a": "p067"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p067",
@@ -1423,14 +940,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:37",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p068"
-   },
-   {
-    "a": "p066"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p068",
@@ -1444,14 +954,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:40",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p067"
-   },
-   {
-    "a": "p069"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p069",
@@ -1465,14 +968,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:43",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p070"
-   },
-   {
-    "a": "p068"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p070",
@@ -1486,14 +982,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:45",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p071"
-   },
-   {
-    "a": "p069"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p071",
@@ -1507,14 +996,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:46",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p072"
-   },
-   {
-    "a": "p070"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p072",
@@ -1528,14 +1010,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:48",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p071"
-   },
-   {
-    "a": "p073"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p073",
@@ -1549,14 +1024,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:51",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p074"
-   },
-   {
-    "a": "p072"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p074",
@@ -1570,14 +1038,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:52",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p073"
-   },
-   {
-    "a": "p075"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p075",
@@ -1591,14 +1052,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:54",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p076"
-   },
-   {
-    "a": "p074"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p076",
@@ -1612,14 +1066,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:55",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p077"
-   },
-   {
-    "a": "p075"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p077",
@@ -1633,14 +1080,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 11:56",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p076"
-   },
-   {
-    "a": "p078"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p078",
@@ -1654,14 +1094,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 12:01",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p079"
-   },
-   {
-    "a": "p077"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p079",
@@ -1675,14 +1108,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 12:02",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p080"
-   },
-   {
-    "a": "p078"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p080",
@@ -1696,14 +1122,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 12:02",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p081"
-   },
-   {
-    "a": "p079"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p081",
@@ -1717,14 +1136,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 12:04",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p080"
-   },
-   {
-    "a": "p082"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p082",
@@ -1738,14 +1150,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 12:07",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p083"
-   },
-   {
-    "a": "p081"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p083",
@@ -1759,14 +1164,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 12:08",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p082"
-   },
-   {
-    "a": "p084"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p084",
@@ -1780,14 +1178,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 12:10",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p085"
-   },
-   {
-    "a": "p083"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p085",
@@ -1801,14 +1192,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 12:11",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p084"
-   },
-   {
-    "a": "p086"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p086",
@@ -1822,14 +1206,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 12:11",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p087"
-   },
-   {
-    "a": "p085"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p087",
@@ -1843,14 +1220,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 12:13",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p088"
-   },
-   {
-    "a": "p086"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p088",
@@ -1864,14 +1234,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 12:14",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p089"
-   },
-   {
-    "a": "p087"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p089",
@@ -1885,14 +1248,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:06",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p088"
-   },
-   {
-    "a": "p090"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p090",
@@ -1906,14 +1262,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:06",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p091"
-   },
-   {
-    "a": "p089"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p091",
@@ -1927,14 +1276,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:07",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p090"
-   },
-   {
-    "a": "p092"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p092",
@@ -1948,14 +1290,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:08",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p093"
-   },
-   {
-    "a": "p091"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p093",
@@ -1969,14 +1304,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:09",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p092"
-   },
-   {
-    "a": "p094"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p094",
@@ -1990,20 +1318,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-21 14:12",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p095"
-   },
-   {
-    "a": "p028"
-   },
-   {
-    "a": "p093"
-   },
-   {
-    "a": "p104"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p095",
@@ -2017,23 +1332,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:13",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p094"
-   },
-   {
-    "a": "p096"
-   },
-   {
-    "a": "p098"
-   },
-   {
-    "a": "p105"
-   },
-   {
-    "a": "p103"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p096",
@@ -2047,17 +1346,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:14",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p095"
-   },
-   {
-    "a": "p097"
-   },
-   {
-    "a": "p261"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p097",
@@ -2071,14 +1360,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:15",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p098"
-   },
-   {
-    "a": "p096"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p098",
@@ -2092,20 +1374,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-21 14:16",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p097"
-   },
-   {
-    "a": "p099"
-   },
-   {
-    "a": "p095"
-   },
-   {
-    "a": "p103"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p099",
@@ -2119,14 +1388,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-21 14:17",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p098"
-   },
-   {
-    "a": "p100"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p100",
@@ -2140,14 +1402,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-21 14:18",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p101"
-   },
-   {
-    "a": "p099"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p101",
@@ -2161,14 +1416,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:19",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p100"
-   },
-   {
-    "a": "p102"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p102",
@@ -2182,14 +1430,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:20",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p101"
-   },
-   {
-    "a": "p103"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p103",
@@ -2203,17 +1444,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-21 14:22",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p104"
-   },
-   {
-    "a": "p102"
-   },
-   {
-    "a": "p095"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p104",
@@ -2227,20 +1458,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:24",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p105"
-   },
-   {
-    "a": "p103"
-   },
-   {
-    "a": "p095"
-   },
-   {
-    "a": "p094"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p105",
@@ -2254,17 +1472,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-21 14:25",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p104"
-   },
-   {
-    "a": "p106"
-   },
-   {
-    "a": "p095"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p106",
@@ -2278,14 +1486,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:29",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p107"
-   },
-   {
-    "a": "p105"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p107",
@@ -2299,14 +1500,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:31",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p106"
-   },
-   {
-    "a": "p108"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p108",
@@ -2320,14 +1514,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:32",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p109"
-   },
-   {
-    "a": "p107"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p109",
@@ -2341,14 +1528,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:33",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p108"
-   },
-   {
-    "a": "p110"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p110",
@@ -2362,14 +1542,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-21 14:36",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p111"
-   },
-   {
-    "a": "p109"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p111",
@@ -2383,14 +1556,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-21 14:37",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p110"
-   },
-   {
-    "a": "p112"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p112",
@@ -2404,14 +1570,7 @@ const PUNTOS = [
   "revisar": false,
   "fecha": "2026-11-21 14:38",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p113"
-   },
-   {
-    "a": "p111"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p113",
@@ -2425,11 +1584,7 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-21 14:40",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p112"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p114",
@@ -2441,11 +1596,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:32",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p115"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2458,14 +1609,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:33",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p114"
-   },
-   {
-    "a": "p116"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2478,14 +1622,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:37",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p115"
-   },
-   {
-    "a": "p117"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2498,14 +1635,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:38",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p116"
-   },
-   {
-    "a": "p118"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2518,14 +1648,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:39",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p117"
-   },
-   {
-    "a": "p119"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2538,14 +1661,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:40",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p118"
-   },
-   {
-    "a": "p120"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2558,14 +1674,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:41",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p119"
-   },
-   {
-    "a": "p121"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2578,14 +1687,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:42",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p120"
-   },
-   {
-    "a": "p122"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2598,14 +1700,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:43",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p121"
-   },
-   {
-    "a": "p123"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2618,14 +1713,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:45",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p122"
-   },
-   {
-    "a": "p124"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2638,14 +1726,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:47",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p123"
-   },
-   {
-    "a": "p125"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2658,14 +1739,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:48",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p124"
-   },
-   {
-    "a": "p126"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2678,14 +1752,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:49",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p125"
-   },
-   {
-    "a": "p127"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2698,14 +1765,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:50",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p126"
-   },
-   {
-    "a": "p128"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2718,14 +1778,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:50",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p127"
-   },
-   {
-    "a": "p129"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2738,14 +1791,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:51",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p128"
-   },
-   {
-    "a": "p130"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2758,14 +1804,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:54",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p129"
-   },
-   {
-    "a": "p131"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2778,14 +1817,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 07:55",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p130"
-   },
-   {
-    "a": "p132"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2798,14 +1830,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:00",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p131"
-   },
-   {
-    "a": "p133"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2818,14 +1843,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:01",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p132"
-   },
-   {
-    "a": "p134"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2838,14 +1856,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:02",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p133"
-   },
-   {
-    "a": "p135"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2858,14 +1869,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:03",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p134"
-   },
-   {
-    "a": "p136"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2878,14 +1882,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:04",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p135"
-   },
-   {
-    "a": "p137"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2898,14 +1895,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:06",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p136"
-   },
-   {
-    "a": "p138"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2918,14 +1908,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:07",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p137"
-   },
-   {
-    "a": "p139"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2938,14 +1921,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:08",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p138"
-   },
-   {
-    "a": "p140"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2958,14 +1934,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:08",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p139"
-   },
-   {
-    "a": "p141"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2978,14 +1947,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:10",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p140"
-   },
-   {
-    "a": "p142"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -2998,14 +1960,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:11",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p141"
-   },
-   {
-    "a": "p143"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3018,14 +1973,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:13",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p142"
-   },
-   {
-    "a": "p144"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3038,14 +1986,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:14",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p143"
-   },
-   {
-    "a": "p145"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3058,14 +1999,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:15",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p144"
-   },
-   {
-    "a": "p146"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3078,17 +2012,7 @@ const PUNTOS = [
   "norte": 165.5,
   "fecha": "2026-11-20 08:18",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p145"
-   },
-   {
-    "a": "p147"
-   },
-   {
-    "a": "p022"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p147",
@@ -3100,17 +2024,7 @@ const PUNTOS = [
   "norte": 276.8,
   "fecha": "2026-11-20 08:20",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p146"
-   },
-   {
-    "a": "p148"
-   },
-   {
-    "a": "p018"
-   }
-  ],
+  "caminos": [],
   "revisar": true
  },
  {
@@ -3123,14 +2037,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:21",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p147"
-   },
-   {
-    "a": "p149"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3143,14 +2050,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:22",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p148"
-   },
-   {
-    "a": "p150"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3163,14 +2063,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:23",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p149"
-   },
-   {
-    "a": "p151"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3183,14 +2076,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:26",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p150"
-   },
-   {
-    "a": "p152"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3203,14 +2089,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:27",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p151"
-   },
-   {
-    "a": "p153"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3223,14 +2102,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:31",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p152"
-   },
-   {
-    "a": "p154"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3243,14 +2115,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:32",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p153"
-   },
-   {
-    "a": "p155"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3263,14 +2128,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:33",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p154"
-   },
-   {
-    "a": "p156"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3283,17 +2141,7 @@ const PUNTOS = [
   "norte": 129.7,
   "fecha": "2026-11-20 08:35",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p155"
-   },
-   {
-    "a": "p157"
-   },
-   {
-    "a": "p017"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p157",
@@ -3305,14 +2153,7 @@ const PUNTOS = [
   "norte": 192.6,
   "fecha": "2026-11-20 08:37",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p156"
-   },
-   {
-    "a": "p158"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p158",
@@ -3324,14 +2165,7 @@ const PUNTOS = [
   "norte": 173.8,
   "fecha": "2026-11-20 08:39",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p157"
-   },
-   {
-    "a": "p159"
-   }
-  ],
+  "caminos": [],
   "revisar": true
  },
  {
@@ -3344,14 +2178,7 @@ const PUNTOS = [
   "norte": 333.0,
   "fecha": "2026-11-20 08:40",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p158"
-   },
-   {
-    "a": "p160"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p160",
@@ -3363,14 +2190,7 @@ const PUNTOS = [
   "norte": 149.6,
   "fecha": "2026-11-20 08:42",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p159"
-   },
-   {
-    "a": "p161"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p161",
@@ -3382,14 +2202,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:44",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p160"
-   },
-   {
-    "a": "p162"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p162",
@@ -3401,14 +2214,7 @@ const PUNTOS = [
   "norte": 264.9,
   "fecha": "2026-11-20 08:46",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p161"
-   },
-   {
-    "a": "p163"
-   }
-  ],
+  "caminos": [],
   "revisar": true
  },
  {
@@ -3421,14 +2227,7 @@ const PUNTOS = [
   "norte": 63.3,
   "fecha": "2026-11-20 08:49",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p162"
-   },
-   {
-    "a": "p164"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p164",
@@ -3440,14 +2239,7 @@ const PUNTOS = [
   "norte": 141.4,
   "fecha": "2026-11-20 08:51",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p163"
-   },
-   {
-    "a": "p165"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p165",
@@ -3459,14 +2251,7 @@ const PUNTOS = [
   "norte": 0.7,
   "fecha": "2026-11-20 08:53",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p164"
-   },
-   {
-    "a": "p166"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p166",
@@ -3478,14 +2263,7 @@ const PUNTOS = [
   "norte": 23.3,
   "fecha": "2026-11-20 08:55",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p165"
-   },
-   {
-    "a": "p167"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p167",
@@ -3497,11 +2275,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 08:56",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p166"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p168",
@@ -3513,14 +2287,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:08",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p169"
-   },
-   {
-    "a": "p041"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3533,14 +2300,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:09",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p168"
-   },
-   {
-    "a": "p170"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3553,14 +2313,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:10",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p169"
-   },
-   {
-    "a": "p171"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3573,14 +2326,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:12",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p170"
-   },
-   {
-    "a": "p172"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3593,14 +2339,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:15",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p171"
-   },
-   {
-    "a": "p173"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3613,14 +2352,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:17",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p172"
-   },
-   {
-    "a": "p174"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3633,14 +2365,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:19",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p173"
-   },
-   {
-    "a": "p175"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3653,14 +2378,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:20",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p174"
-   },
-   {
-    "a": "p176"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3673,14 +2391,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:21",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p175"
-   },
-   {
-    "a": "p177"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3693,14 +2404,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:21",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p176"
-   },
-   {
-    "a": "p178"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3713,14 +2417,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:22",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p177"
-   },
-   {
-    "a": "p179"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3733,14 +2430,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:53",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p178"
-   },
-   {
-    "a": "p180"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3753,14 +2443,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:55",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p179"
-   },
-   {
-    "a": "p181"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3773,14 +2456,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:56",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p180"
-   },
-   {
-    "a": "p182"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3793,11 +2469,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 11:57",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p181"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3810,11 +2482,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 12:32",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p184"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3827,14 +2495,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 12:35",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p183"
-   },
-   {
-    "a": "p185"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3847,14 +2508,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 12:37",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p184"
-   },
-   {
-    "a": "p186"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3867,14 +2521,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 12:38",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p185"
-   },
-   {
-    "a": "p187"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3887,14 +2534,7 @@ const PUNTOS = [
   "norte": 198.1,
   "fecha": "2026-11-20 12:41",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p186"
-   },
-   {
-    "a": "p188"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p188",
@@ -3906,14 +2546,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 12:42",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p187"
-   },
-   {
-    "a": "p189"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3926,14 +2559,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 12:43",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p188"
-   },
-   {
-    "a": "p190"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -3946,17 +2572,7 @@ const PUNTOS = [
   "norte": 112.8,
   "fecha": "2026-11-20 12:46",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p189"
-   },
-   {
-    "a": "p191"
-   },
-   {
-    "a": "p193"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p191",
@@ -3968,14 +2584,7 @@ const PUNTOS = [
   "norte": 112.4,
   "fecha": "2026-11-20 12:47",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p190"
-   },
-   {
-    "a": "p192"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p192",
@@ -3987,17 +2596,7 @@ const PUNTOS = [
   "norte": 350.0,
   "fecha": "2026-11-20 12:48",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p191"
-   },
-   {
-    "a": "p193"
-   },
-   {
-    "a": "p020"
-   }
-  ],
+  "caminos": [],
   "revisar": true
  },
  {
@@ -4010,17 +2609,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 12:50",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p192"
-   },
-   {
-    "a": "p194"
-   },
-   {
-    "a": "p190"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p194",
@@ -4032,14 +2621,7 @@ const PUNTOS = [
   "norte": 165.2,
   "fecha": "2026-11-20 12:51",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p193"
-   },
-   {
-    "a": "p195"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p195",
@@ -4051,14 +2633,7 @@ const PUNTOS = [
   "norte": 294.1,
   "fecha": "2026-11-20 12:52",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p194"
-   },
-   {
-    "a": "p196"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p196",
@@ -4070,14 +2645,7 @@ const PUNTOS = [
   "norte": 2.1,
   "fecha": "2026-11-20 12:53",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p195"
-   },
-   {
-    "a": "p197"
-   }
-  ],
+  "caminos": [],
   "revisar": true
  },
  {
@@ -4090,14 +2658,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 12:55",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p196"
-   },
-   {
-    "a": "p198"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p198",
@@ -4109,14 +2670,7 @@ const PUNTOS = [
   "norte": 104.0,
   "fecha": "2026-11-20 12:56",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p197"
-   },
-   {
-    "a": "p199"
-   }
-  ],
+  "caminos": [],
   "revisar": true
  },
  {
@@ -4129,14 +2683,7 @@ const PUNTOS = [
   "norte": 271.9,
   "fecha": "2026-11-20 12:57",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p198"
-   },
-   {
-    "a": "p200"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p200",
@@ -4148,14 +2695,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 13:03",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p199"
-   },
-   {
-    "a": "p201"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4168,14 +2708,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 13:04",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p200"
-   },
-   {
-    "a": "p202"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4188,14 +2721,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 13:09",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p201"
-   },
-   {
-    "a": "p203"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4208,14 +2734,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 13:15",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p202"
-   },
-   {
-    "a": "p204"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4228,14 +2747,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 13:16",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p203"
-   },
-   {
-    "a": "p205"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4248,14 +2760,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 13:16",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p204"
-   },
-   {
-    "a": "p206"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4268,14 +2773,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 13:17",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p205"
-   },
-   {
-    "a": "p207"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4288,14 +2786,7 @@ const PUNTOS = [
   "norte": 24.2,
   "fecha": "2026-11-20 13:22",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p206"
-   },
-   {
-    "a": "p208"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p208",
@@ -4307,14 +2798,7 @@ const PUNTOS = [
   "norte": 31.6,
   "fecha": "2026-11-20 13:23",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p207"
-   },
-   {
-    "a": "p209"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p209",
@@ -4326,14 +2810,7 @@ const PUNTOS = [
   "norte": 314.1,
   "fecha": "2026-11-20 13:25",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p208"
-   },
-   {
-    "a": "p210"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p210",
@@ -4345,14 +2822,7 @@ const PUNTOS = [
   "norte": 58.6,
   "fecha": "2026-11-20 13:26",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p209"
-   },
-   {
-    "a": "p211"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p211",
@@ -4364,14 +2834,7 @@ const PUNTOS = [
   "norte": 58.5,
   "fecha": "2026-11-20 15:22",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p210"
-   },
-   {
-    "a": "p212"
-   }
-  ],
+  "caminos": [],
   "revisar": true
  },
  {
@@ -4384,14 +2847,7 @@ const PUNTOS = [
   "norte": 220.9,
   "fecha": "2026-11-20 15:23",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p211"
-   },
-   {
-    "a": "p213"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p213",
@@ -4403,14 +2859,7 @@ const PUNTOS = [
   "norte": 106.3,
   "fecha": "2026-11-20 15:24",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p212"
-   },
-   {
-    "a": "p214"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p214",
@@ -4422,14 +2871,7 @@ const PUNTOS = [
   "norte": 124.4,
   "fecha": "2026-11-20 15:25",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p213"
-   },
-   {
-    "a": "p215"
-   }
-  ],
+  "caminos": [],
   "revisar": true
  },
  {
@@ -4442,14 +2884,7 @@ const PUNTOS = [
   "norte": 291.5,
   "fecha": "2026-11-20 15:26",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p214"
-   },
-   {
-    "a": "p216"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p216",
@@ -4461,14 +2896,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:27",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p215"
-   },
-   {
-    "a": "p217"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4481,14 +2909,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:28",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p216"
-   },
-   {
-    "a": "p218"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4501,14 +2922,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:30",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p217"
-   },
-   {
-    "a": "p219"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4521,14 +2935,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:32",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p218"
-   },
-   {
-    "a": "p220"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4541,14 +2948,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:33",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p219"
-   },
-   {
-    "a": "p221"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4561,14 +2961,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:36",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p220"
-   },
-   {
-    "a": "p222"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4581,14 +2974,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:37",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p221"
-   },
-   {
-    "a": "p223"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4601,14 +2987,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:39",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p222"
-   },
-   {
-    "a": "p224"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4621,14 +3000,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:41",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p223"
-   },
-   {
-    "a": "p225"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4641,14 +3013,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:42",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p224"
-   },
-   {
-    "a": "p226"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -4661,14 +3026,7 @@ const PUNTOS = [
   "norte": 81.6,
   "fecha": "2026-11-20 15:44",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p225"
-   },
-   {
-    "a": "p227"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p227",
@@ -4680,14 +3038,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:45",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p226"
-   },
-   {
-    "a": "p228"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p228",
@@ -4699,14 +3050,7 @@ const PUNTOS = [
   "norte": 146.7,
   "fecha": "2026-11-20 15:46",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p227"
-   },
-   {
-    "a": "p229"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p229",
@@ -4718,14 +3062,7 @@ const PUNTOS = [
   "norte": 275.6,
   "fecha": "2026-11-20 15:48",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p228"
-   },
-   {
-    "a": "p230"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p230",
@@ -4737,20 +3074,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:50",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p229"
-   },
-   {
-    "a": "p231"
-   },
-   {
-    "a": "p233"
-   },
-   {
-    "a": "p234"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p231",
@@ -4762,14 +3086,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:52",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p230"
-   },
-   {
-    "a": "p232"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p232",
@@ -4781,14 +3098,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 15:53",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p231"
-   },
-   {
-    "a": "p233"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p233",
@@ -4800,20 +3110,7 @@ const PUNTOS = [
   "norte": 345.2,
   "fecha": "2026-11-20 15:54",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p232"
-   },
-   {
-    "a": "p234"
-   },
-   {
-    "a": "p230"
-   },
-   {
-    "a": "p028"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p234",
@@ -4825,17 +3122,7 @@ const PUNTOS = [
   "norte": 21.7,
   "fecha": "2026-11-20 15:55",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p233"
-   },
-   {
-    "a": "p235"
-   },
-   {
-    "a": "p230"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p235",
@@ -4847,14 +3134,7 @@ const PUNTOS = [
   "norte": 23.5,
   "fecha": "2026-11-20 15:56",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p234"
-   },
-   {
-    "a": "p236"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p236",
@@ -4866,17 +3146,7 @@ const PUNTOS = [
   "norte": 24.6,
   "fecha": "2026-11-20 15:57",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p235"
-   },
-   {
-    "a": "p237"
-   },
-   {
-    "a": "p027"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p237",
@@ -4888,14 +3158,7 @@ const PUNTOS = [
   "norte": 181.3,
   "fecha": "2026-11-20 15:59",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p236"
-   },
-   {
-    "a": "p238"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p238",
@@ -4907,14 +3170,7 @@ const PUNTOS = [
   "norte": 105.4,
   "fecha": "2026-11-20 16:00",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p237"
-   },
-   {
-    "a": "p239"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p239",
@@ -4926,14 +3182,7 @@ const PUNTOS = [
   "norte": 337.9,
   "fecha": "2026-11-20 16:01",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p238"
-   },
-   {
-    "a": "p240"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p240",
@@ -4945,14 +3194,7 @@ const PUNTOS = [
   "norte": 356.7,
   "fecha": "2026-11-20 16:02",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p239"
-   },
-   {
-    "a": "p241"
-   }
-  ],
+  "caminos": [],
   "revisar": true
  },
  {
@@ -4965,14 +3207,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:04",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p240"
-   },
-   {
-    "a": "p242"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p242",
@@ -4984,14 +3219,7 @@ const PUNTOS = [
   "norte": 302.6,
   "fecha": "2026-11-20 16:05",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p241"
-   },
-   {
-    "a": "p243"
-   }
-  ],
+  "caminos": [],
   "revisar": true
  },
  {
@@ -5004,14 +3232,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:07",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p242"
-   },
-   {
-    "a": "p244"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p244",
@@ -5023,14 +3244,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:08",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p243"
-   },
-   {
-    "a": "p245"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5043,14 +3257,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:10",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p244"
-   },
-   {
-    "a": "p246"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5063,14 +3270,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:12",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p245"
-   },
-   {
-    "a": "p247"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5083,14 +3283,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:16",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p246"
-   },
-   {
-    "a": "p248"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5103,14 +3296,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:17",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p247"
-   },
-   {
-    "a": "p249"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5123,14 +3309,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:19",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p248"
-   },
-   {
-    "a": "p250"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5143,14 +3322,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:20",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p249"
-   },
-   {
-    "a": "p251"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5163,14 +3335,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:23",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p250"
-   },
-   {
-    "a": "p252"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5183,14 +3348,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:24",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p251"
-   },
-   {
-    "a": "p253"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5203,14 +3361,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:25",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p252"
-   },
-   {
-    "a": "p254"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5223,14 +3374,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:27",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p253"
-   },
-   {
-    "a": "p255"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5243,14 +3387,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:28",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p254"
-   },
-   {
-    "a": "p256"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5263,14 +3400,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:29",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p255"
-   },
-   {
-    "a": "p257"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5283,14 +3413,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:30",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p256"
-   },
-   {
-    "a": "p258"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5303,14 +3426,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:32",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p257"
-   },
-   {
-    "a": "p259"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5323,14 +3439,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:33",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p258"
-   },
-   {
-    "a": "p260"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5343,14 +3452,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:34",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p259"
-   },
-   {
-    "a": "p261"
-   }
-  ],
+  "caminos": [],
   "interior": true
  },
  {
@@ -5363,14 +3465,7 @@ const PUNTOS = [
   "norte": null,
   "fecha": "2026-11-20 16:37",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p260"
-   },
-   {
-    "a": "p096"
-   }
-  ]
+  "caminos": []
  }
 ];
 
