@@ -2,7 +2,7 @@
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
 const VERSION_DATOS = '1796165837776';
-const INICIO = 'p018';
+const INICIO = 'p243';
 const PUNTOS = [
  {
   "id": "p001",
