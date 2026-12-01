@@ -1,7 +1,7 @@
-// Recorrido 360 · editado el 30/11/2026, 8:21:20 p.m.
+// Recorrido 360 · editado el 30/11/2026, 10:33:23 p.m.
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
-const VERSION_DATOS = '1796091680605';
+const VERSION_DATOS = '1796099603121';
 const INICIO = 'p018';
 const PUNTOS = [
  {
@@ -362,6 +362,9 @@ const PUNTOS = [
    },
    {
     "a": "p017"
+   },
+   {
+    "a": "p019"
    }
   ]
  },
@@ -375,19 +378,36 @@ const PUNTOS = [
   "norte": 166.8,
   "fecha": "2026-11-07 13:11",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p018"
+   },
+   {
+    "a": "p020"
+   }
+  ]
  },
  {
   "id": "p020",
   "nombre": "Punto 20",
   "foto": "panoramas/IMG_20261107_131323_00_merged.jpg",
-  "lat": 19.5845556,
-  "lng": -99.2845833,
+  "lat": 19.584624,
+  "lng": -99.2846073,
   "angulo": 360,
   "norte": 176.4,
   "fecha": "2026-11-07 13:13",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p019"
+   },
+   {
+    "a": "p192"
+   },
+   {
+    "a": "p194"
+   }
+  ]
  },
  {
   "id": "p021",
@@ -2599,6 +2619,9 @@ const PUNTOS = [
    {
     "a": "p166",
     "yaw": 4
+   },
+   {
+    "a": "p191"
    }
   ]
  },
@@ -2978,50 +3001,81 @@ const PUNTOS = [
   "id": "p190",
   "nombre": "Punto 190",
   "foto": "panoramas/IMG_20261120_124608_00_merged.jpg",
-  "lat": 19.5845278,
-  "lng": -99.2846944,
+  "lat": 19.5845027,
+  "lng": -99.284716,
   "angulo": 360,
   "norte": 112.8,
   "fecha": "2026-11-20 12:46",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p192"
+   },
+   {
+    "a": "p191"
+   }
+  ]
  },
  {
   "id": "p191",
   "nombre": "Punto 191",
   "foto": "panoramas/IMG_20261120_124725_00_merged.jpg",
-  "lat": 19.5845278,
-  "lng": -99.2847778,
+  "lat": 19.5845583,
+  "lng": -99.2848286,
   "angulo": 360,
-  "norte": 112.4,
+  "norte": 120,
   "fecha": "2026-11-20 12:47",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p190"
+   },
+   {
+    "a": "p165"
+   }
+  ]
  },
  {
   "id": "p192",
   "nombre": "Punto 192",
   "foto": "panoramas/IMG_20261120_124854_00_merged.jpg",
-  "lat": 19.5845556,
-  "lng": -99.2846389,
+  "lat": 19.584533,
+  "lng": -99.2846502,
   "angulo": 360,
-  "norte": 350,
+  "norte": 346,
   "revisar": true,
   "fecha": "2026-11-20 12:48",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p020"
+   },
+   {
+    "a": "p193"
+   },
+   {
+    "a": "p190"
+   }
+  ]
  },
  {
   "id": "p193",
   "nombre": "Punto 193",
   "foto": "panoramas/IMG_20261120_125006_00_merged.jpg",
-  "lat": 19.5845556,
-  "lng": -99.2846944,
+  "lat": 19.5845924,
+  "lng": -99.2847066,
   "angulo": 360,
   "norte": null,
   "fecha": "2026-11-20 12:50",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p192"
+   },
+   {
+    "a": "p194"
+   }
+  ]
  },
  {
   "id": "p194",
@@ -3033,7 +3087,17 @@ const PUNTOS = [
   "norte": 165.2,
   "fecha": "2026-11-20 12:51",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p020"
+   },
+   {
+    "a": "p193"
+   },
+   {
+    "a": "p195"
+   }
+  ]
  },
  {
   "id": "p195",
@@ -3042,10 +3106,17 @@ const PUNTOS = [
   "lat": 19.5849444,
   "lng": -99.2848056,
   "angulo": 360,
-  "norte": 294.1,
+  "norte": 277,
   "fecha": "2026-11-20 12:52",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p194"
+   },
+   {
+    "a": "p196"
+   }
+  ]
  },
  {
   "id": "p196",
@@ -3054,36 +3125,60 @@ const PUNTOS = [
   "lat": 19.5850556,
   "lng": -99.2848056,
   "angulo": 360,
-  "norte": 2.1,
+  "norte": 10,
   "revisar": true,
   "fecha": "2026-11-20 12:53",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p195"
+   },
+   {
+    "a": "p197"
+   }
+  ]
  },
  {
   "id": "p197",
   "nombre": "Punto 197",
   "foto": "panoramas/IMG_20261120_125501_00_merged.jpg",
-  "lat": 19.5852222,
-  "lng": -99.2845833,
+  "lat": 19.5852494,
+  "lng": -99.284606,
   "angulo": 360,
-  "norte": null,
+  "norte": 322,
   "fecha": "2026-11-20 12:55",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p196"
+   },
+   {
+    "a": "p198"
+   }
+  ]
  },
  {
   "id": "p198",
   "nombre": "Punto 198",
   "foto": "panoramas/IMG_20261120_125603_00_merged.jpg",
-  "lat": 19.5854167,
-  "lng": -99.2843889,
+  "lat": 19.5853682,
+  "lng": -99.2844772,
   "angulo": 360,
-  "norte": 104,
+  "norte": 126,
   "revisar": true,
   "fecha": "2026-11-20 12:56",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p197"
+   },
+   {
+    "a": "p199"
+   },
+   {
+    "a": "p240"
+   }
+  ]
  },
  {
   "id": "p199",
@@ -3097,8 +3192,10 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p242",
-    "yaw": 157.7
+    "a": "p198"
+   },
+   {
+    "a": "p243"
    }
   ]
  },
@@ -3545,8 +3642,8 @@ const PUNTOS = [
   "id": "p235",
   "nombre": "Punto 235",
   "foto": "panoramas/IMG_20261120_155647_00_merged.jpg",
-  "lat": 19.5854167,
-  "lng": -99.2838889,
+  "lat": 19.5854566,
+  "lng": -99.283808,
   "angulo": 360,
   "norte": 23.5,
   "fecha": "2026-11-20 15:56",
@@ -3569,8 +3666,8 @@ const PUNTOS = [
   "id": "p237",
   "nombre": "Punto 237",
   "foto": "panoramas/IMG_20261120_155903_00_merged.jpg",
-  "lat": 19.5854444,
-  "lng": -99.2838611,
+  "lat": 19.5853745,
+  "lng": -99.2839046,
   "angulo": 360,
   "norte": 181.3,
   "fecha": "2026-11-20 15:59",
@@ -3593,26 +3690,37 @@ const PUNTOS = [
   "id": "p239",
   "nombre": "Punto 239",
   "foto": "panoramas/IMG_20261120_160115_00_merged.jpg",
-  "lat": 19.5853333,
-  "lng": -99.2841667,
+  "lat": 19.5853202,
+  "lng": -99.2841446,
   "angulo": 360,
   "norte": 337.9,
   "fecha": "2026-11-20 16:01",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p240"
+   }
+  ]
  },
  {
   "id": "p240",
   "nombre": "Punto 240",
   "foto": "panoramas/IMG_20261120_160230_00_merged.jpg",
-  "lat": 19.5853333,
-  "lng": -99.2842778,
+  "lat": 19.5853202,
+  "lng": -99.2842788,
   "angulo": 360,
-  "norte": 356.7,
+  "norte": 349,
   "revisar": true,
   "fecha": "2026-11-20 16:02",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p198"
+   },
+   {
+    "a": "p239"
+   }
+  ]
  },
  {
   "id": "p241",
@@ -3628,10 +3736,10 @@ const PUNTOS = [
  },
  {
   "id": "p242",
-  "nombre": "EDIFICIO A",
+  "nombre": "Hacia la chancha de voleiball",
   "foto": "panoramas/IMG_20261120_160543_00_merged.jpg",
-  "lat": 19.5856389,
-  "lng": -99.2840556,
+  "lat": 19.5855703,
+  "lng": -99.2840213,
   "angulo": 360,
   "norte": 302.6,
   "revisar": true,
@@ -3639,29 +3747,34 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p244",
-    "yaw": 85.7
-   },
-   {
-    "a": "p199",
-    "yaw": 60.5
-   },
-   {
-    "a": "p261"
+    "a": "p243"
    }
   ]
  },
  {
   "id": "p243",
-  "nombre": "Punto 243",
+  "nombre": "Edificio A",
   "foto": "panoramas/IMG_20261120_160714_00_merged.jpg",
-  "lat": 19.5855556,
-  "lng": -99.284,
+  "lat": 19.5856259,
+  "lng": -99.2840695,
   "angulo": 360,
-  "norte": null,
+  "norte": 112,
   "fecha": "2026-11-20 16:07",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p244"
+   },
+   {
+    "a": "p261"
+   },
+   {
+    "a": "p199"
+   },
+   {
+    "a": "p242"
+   }
+  ]
  },
  {
   "id": "p244",
@@ -3676,12 +3789,11 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p242",
-    "yaw": -34.9
-   },
-   {
     "a": "p245",
     "yaw": 140.5
+   },
+   {
+    "a": "p243"
    }
   ]
  },
@@ -3997,12 +4109,11 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p242",
-    "yaw": 112
-   },
-   {
     "a": "p096",
     "yaw": -69.4
+   },
+   {
+    "a": "p243"
    }
   ]
  }
