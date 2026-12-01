@@ -1,7 +1,7 @@
-// Recorrido 360 · editado el 1/12/2026, 4:57:17 p.m.
+// Recorrido 360 · editado el 1/12/2026, 8:29:18 p.m.
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
-const VERSION_DATOS = '1796165837776';
+const VERSION_DATOS = '1796178558024';
 const INICIO = 'p243';
 const PUNTOS = [
  {
@@ -725,7 +725,7 @@ const PUNTOS = [
  },
  {
   "id": "p036",
-  "nombre": "Punto 36",
+  "nombre": "Edificio D",
   "foto": "panoramas/IMG_20261107_133839_00_merged.jpg",
   "lat": 19.5852241,
   "lng": -99.2829618,
@@ -742,6 +742,9 @@ const PUNTOS = [
    },
    {
     "a": "p037"
+   },
+   {
+    "a": "p082"
    }
   ]
  },
@@ -1238,38 +1241,59 @@ const PUNTOS = [
   "norte": 304.9,
   "fecha": "2026-11-21 11:30",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p064"
+   },
+   {
+    "a": "p229"
+   }
+  ]
  },
  {
   "id": "p064",
   "nombre": "Punto 64",
   "foto": "panoramas/IMG_20261121_113155_00_merged.jpg",
-  "lat": 19.5861944,
-  "lng": -99.2831944,
+  "lat": 19.5862211,
+  "lng": -99.2831737,
   "angulo": 360,
-  "norte": 45.9,
+  "norte": 30,
   "fecha": "2026-11-21 11:31",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p065"
+   },
+   {
+    "a": "p063"
+   }
+  ]
  },
  {
   "id": "p065",
   "nombre": "Punto 65",
   "foto": "panoramas/IMG_20261121_113252_00_merged.jpg",
-  "lat": 19.5861944,
-  "lng": -99.2831667,
+  "lat": 19.5862754,
+  "lng": -99.28323,
   "angulo": 360,
-  "norte": null,
+  "norte": 250,
   "fecha": "2026-11-21 11:32",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p066"
+   },
+   {
+    "a": "p064"
+   }
+  ]
  },
  {
   "id": "p066",
   "nombre": "CAMINO AL ESTACIONAMIENTO UNO  ",
   "foto": "panoramas/IMG_20261121_113420_00_merged.jpg",
-  "lat": 19.5861667,
-  "lng": -99.2832778,
+  "lat": 19.5861933,
+  "lng": -99.2833561,
   "angulo": 360,
   "norte": 276.7,
   "fecha": "2026-11-21 11:34",
@@ -1277,6 +1301,9 @@ const PUNTOS = [
   "caminos": [
    {
     "a": "p099"
+   },
+   {
+    "a": "p065"
    }
   ]
  },
@@ -1477,29 +1504,49 @@ const PUNTOS = [
  },
  {
   "id": "p082",
-  "nombre": "Punto 82",
+  "nombre": "Entrada edificio D",
   "foto": "panoramas/IMG_20261121_120712_00_merged.jpg",
   "lat": 19.5851862,
   "lng": -99.2829323,
   "angulo": 360,
-  "norte": null,
+  "norte": 72,
   "interior": true,
   "fecha": "2026-11-21 12:07",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p036"
+   },
+   {
+    "a": "p083"
+   }
+  ]
  },
  {
   "id": "p083",
-  "nombre": "Punto 83",
+  "nombre": "1er piso Edificio D",
   "foto": "panoramas/IMG_20261121_120805_00_merged.jpg",
-  "lat": 19.5851111,
-  "lng": -99.2829167,
+  "lat": 19.5851281,
+  "lng": -99.2828894,
   "angulo": 360,
-  "norte": null,
+  "norte": 81,
   "interior": true,
   "fecha": "2026-11-21 12:08",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p082"
+   },
+   {
+    "a": "p085"
+   },
+   {
+    "a": "p087"
+   },
+   {
+    "a": "p088"
+   }
+  ]
  },
  {
   "id": "p084",
@@ -1516,68 +1563,94 @@ const PUNTOS = [
  },
  {
   "id": "p085",
-  "nombre": "Punto 85",
+  "nombre": "DAL,Laboratorios Diguitales de idiomas",
   "foto": "panoramas/IMG_20261121_121123_00_merged.jpg",
-  "lat": 19.5851111,
-  "lng": -99.28275,
+  "lat": 19.5851572,
+  "lng": -99.2828397,
   "angulo": 360,
   "norte": null,
   "interior": true,
   "fecha": "2026-11-21 12:11",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p083"
+   },
+   {
+    "a": "p086"
+   }
+  ]
  },
  {
   "id": "p086",
-  "nombre": "Punto 86",
+  "nombre": "Laboratorio diguital de idiomas Sala-B",
   "foto": "panoramas/IMG_20261121_121158_00_merged.jpg",
-  "lat": 19.5851667,
-  "lng": -99.2828333,
+  "lat": 19.5851875,
+  "lng": -99.2828585,
   "angulo": 360,
   "norte": null,
   "interior": true,
   "fecha": "2026-11-21 12:11",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p085"
+   }
+  ]
  },
  {
   "id": "p087",
   "nombre": "Punto 87",
   "foto": "panoramas/IMG_20261121_121329_00_merged.jpg",
-  "lat": 19.5851667,
-  "lng": -99.2828889,
+  "lat": 19.5850991,
+  "lng": -99.2829283,
   "angulo": 360,
   "norte": null,
   "interior": true,
   "fecha": "2026-11-21 12:13",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p083"
+   }
+  ]
  },
  {
   "id": "p088",
-  "nombre": "Punto 88",
+  "nombre": "Escaleras hacia segundo piso",
   "foto": "panoramas/IMG_20261121_121445_00_merged.jpg",
-  "lat": 19.5851389,
-  "lng": -99.2828611,
+  "lat": 19.5851041,
+  "lng": -99.2828719,
   "angulo": 360,
-  "norte": null,
+  "norte": 263,
   "interior": true,
   "fecha": "2026-11-21 12:14",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p083"
+   },
+   {
+    "a": "p089"
+   }
+  ]
  },
  {
   "id": "p089",
-  "nombre": "Punto 89",
+  "nombre": "2do piso Edificio D",
   "foto": "panoramas/IMG_20261121_140611_00_merged.jpg",
-  "lat": 19.5851389,
-  "lng": -99.2828611,
+  "lat": 19.5851496,
+  "lng": -99.2828867,
   "angulo": 360,
   "norte": null,
   "interior": true,
   "fecha": "2026-11-21 14:06",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p088"
+   }
+  ]
  },
  {
   "id": "p090",
@@ -1596,8 +1669,8 @@ const PUNTOS = [
   "id": "p091",
   "nombre": "Punto 91",
   "foto": "panoramas/IMG_20261121_140727_00_merged.jpg",
-  "lat": 19.5851944,
-  "lng": -99.2828056,
+  "lat": 19.585209,
+  "lng": -99.2828344,
   "angulo": 360,
   "norte": null,
   "interior": true,
@@ -1758,7 +1831,7 @@ const PUNTOS = [
   "lat": 19.5859444,
   "lng": -99.2836389,
   "angulo": 360,
-  "norte": 300.9,
+  "norte": 281,
   "revisar": true,
   "fecha": "2026-11-21 14:17",
   "descripcion": "",
@@ -3619,7 +3692,7 @@ const PUNTOS = [
  },
  {
   "id": "p210",
-  "nombre": "Punto 210",
+  "nombre": "Edificio C",
   "foto": "panoramas/IMG_20261120_132654_00_merged.jpg",
   "lat": 19.5854768,
   "lng": -99.2830262,
@@ -3716,7 +3789,7 @@ const PUNTOS = [
  },
  {
   "id": "p215",
-  "nombre": "Punto 215",
+  "nombre": "Edificio B",
   "foto": "panoramas/IMG_20261120_152632_00_merged.jpg",
   "lat": 19.585823,
   "lng": -99.2832327,
@@ -3730,6 +3803,12 @@ const PUNTOS = [
    },
    {
     "a": "p214"
+   },
+   {
+    "a": "p226"
+   },
+   {
+    "a": "p227"
    }
   ]
  },
@@ -3867,49 +3946,80 @@ const PUNTOS = [
   "id": "p226",
   "nombre": "Punto 226",
   "foto": "panoramas/IMG_20261120_154451_00_merged.jpg",
-  "lat": 19.5859167,
-  "lng": -99.2830833,
+  "lat": 19.5859267,
+  "lng": -99.2831522,
   "angulo": 360,
   "norte": 81.6,
   "fecha": "2026-11-20 15:44",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p228"
+   },
+   {
+    "a": "p215"
+   }
+  ]
  },
  {
   "id": "p227",
   "nombre": "Punto 227",
   "foto": "panoramas/IMG_20261120_154551_00_merged.jpg",
-  "lat": 19.5859722,
-  "lng": -99.2830833,
+  "lat": 19.5859064,
+  "lng": -99.2830731,
   "angulo": 360,
-  "norte": null,
+  "norte": 221,
   "fecha": "2026-11-20 15:45",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p228"
+   },
+   {
+    "a": "p215"
+   }
+  ]
  },
  {
   "id": "p228",
   "nombre": "Punto 228",
   "foto": "panoramas/IMG_20261120_154651_00_merged.jpg",
-  "lat": 19.5860278,
-  "lng": -99.283,
+  "lat": 19.5859961,
+  "lng": -99.2830718,
   "angulo": 360,
   "norte": 146.7,
   "fecha": "2026-11-20 15:46",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p229"
+   },
+   {
+    "a": "p227"
+   },
+   {
+    "a": "p226"
+   }
+  ]
  },
  {
   "id": "p229",
   "nombre": "Punto 229",
   "foto": "panoramas/IMG_20261120_154807_00_merged.jpg",
-  "lat": 19.5859444,
-  "lng": -99.2830556,
+  "lat": 19.5860341,
+  "lng": -99.2830208,
   "angulo": 360,
   "norte": 275.6,
   "fecha": "2026-11-20 15:48",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p063"
+   },
+   {
+    "a": "p228"
+   }
+  ]
  },
  {
   "id": "p230",
