@@ -387,7 +387,9 @@ function autoguardar() { guardarLS(CLAVE, JSON.stringify(PUNTOS.map(p => ({ id: 
 function refrescarFlechas() {
   const p = porId[actual]; if (!p || !viewer) return;
   recalcular(p);
-  p.caminos.forEach(c => { try { viewer.removeHotSpot('h_' + c.a); } catch (e) {} });
+  // quitar TODAS las flechas dibujadas (también las que se acaban de borrar) y volver a dibujar
+  ((viewer.getConfig() || {}).hotSpots || []).map(h => h.id).filter(Boolean)
+    .forEach(id => { try { viewer.removeHotSpot(id); } catch (e) {} });
   const cfg = configEscena(p, medidas[p.id] || 0.5);
   cfg.hotSpots.forEach(h => viewer.addHotSpot(h));
 }
