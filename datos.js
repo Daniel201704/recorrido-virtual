@@ -1,7 +1,7 @@
-// Recorrido 360 · editado el 1/12/2026, 10:53:31 p.m.
+// Recorrido 360 · editado el 2/12/2026, 6:54:55 p.m.
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
-const VERSION_DATOS = '1796187211788';
+const VERSION_DATOS = '1796259295128';
 const INICIO = 'p243';
 const PUNTOS = [
  {
@@ -1203,7 +1203,7 @@ const PUNTOS = [
   "lat": 19.5864444,
   "lng": -99.2836667,
   "angulo": 360,
-  "norte": 307.8,
+  "norte": 287,
   "fecha": "2026-11-21 11:25",
   "descripcion": "",
   "caminos": [
@@ -1221,6 +1221,12 @@ const PUNTOS = [
    },
    {
     "a": "p057"
+   },
+   {
+    "a": "p060"
+   },
+   {
+    "a": "p061"
    }
   ]
  },
@@ -1228,37 +1234,55 @@ const PUNTOS = [
   "id": "p060",
   "nombre": "Punto 60",
   "foto": "panoramas/IMG_20261121_112659_00_merged.jpg",
-  "lat": 19.5863889,
-  "lng": -99.28325,
+  "lat": 19.5863942,
+  "lng": -99.2834097,
   "angulo": 360,
   "norte": 278,
   "fecha": "2026-11-21 11:26",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p059"
+   }
+  ]
  },
  {
   "id": "p061",
-  "nombre": "Punto 61",
+  "nombre": "Entrada estacionamiento de Alumnos",
   "foto": "panoramas/IMG_20261121_112814_00_merged.jpg",
-  "lat": 19.5863056,
-  "lng": -99.2834722,
+  "lat": 19.5863322,
+  "lng": -99.2834593,
   "angulo": 360,
-  "norte": 290.3,
+  "norte": 290,
   "fecha": "2026-11-21 11:28",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p062"
+   },
+   {
+    "a": "p059"
+   }
+  ]
  },
  {
   "id": "p062",
   "nombre": "Punto 62",
   "foto": "panoramas/IMG_20261121_112948_00_merged.jpg",
-  "lat": 19.5864167,
-  "lng": -99.2833056,
+  "lat": 19.5863474,
+  "lng": -99.2832729,
   "angulo": 360,
   "norte": 275.7,
   "fecha": "2026-11-21 11:29",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p065"
+   },
+   {
+    "a": "p061"
+   }
+  ]
  },
  {
   "id": "p063",
@@ -1314,6 +1338,9 @@ const PUNTOS = [
    },
    {
     "a": "p064"
+   },
+   {
+    "a": "p062"
    }
   ]
  },
@@ -3471,7 +3498,7 @@ const PUNTOS = [
  },
  {
   "id": "p182",
-  "nombre": "Taller de arquitectura de redes",
+  "nombre": "Taller de arquitectura de Computadoras",
   "foto": "panoramas/IMG_20261120_115707_00_merged.jpg",
   "lat": 19.5849722,
   "lng": -99.2832778,
