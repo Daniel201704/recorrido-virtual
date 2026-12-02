@@ -1,7 +1,7 @@
-// Recorrido 360 · editado el 1/12/2026, 8:29:18 p.m.
+// Recorrido 360 · editado el 1/12/2026, 10:53:31 p.m.
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
-const VERSION_DATOS = '1796178558024';
+const VERSION_DATOS = '1796187211788';
 const INICIO = 'p243';
 const PUNTOS = [
  {
@@ -681,7 +681,7 @@ const PUNTOS = [
  },
  {
   "id": "p034",
-  "nombre": "Punto 34",
+  "nombre": "Edificio E",
   "foto": "panoramas/IMG_20261107_133616_00_merged.jpg",
   "lat": 19.5850801,
   "lng": -99.283171,
@@ -698,6 +698,10 @@ const PUNTOS = [
    },
    {
     "a": "p051"
+   },
+   {
+    "a": "p172",
+    "yaw": 91.3
    }
   ]
  },
@@ -828,6 +832,10 @@ const PUNTOS = [
    },
    {
     "a": "p038"
+   },
+   {
+    "a": "p052",
+    "yaw": 0.9
    }
   ]
  },
@@ -850,6 +858,10 @@ const PUNTOS = [
    },
    {
     "a": "p042"
+   },
+   {
+    "a": "p052",
+    "yaw": -175.4
    }
   ]
  },
@@ -934,7 +946,7 @@ const PUNTOS = [
  },
  {
   "id": "p046",
-  "nombre": "Punto 46",
+  "nombre": "Entrada ED-F",
   "foto": "panoramas/IMG_20261107_144758_00_merged.jpg",
   "lat": 19.5849361,
   "lng": -99.2823985,
@@ -948,6 +960,14 @@ const PUNTOS = [
    },
    {
     "a": "p045"
+   },
+   {
+    "a": "p171",
+    "yaw": 44.9
+   },
+   {
+    "a": "p200",
+    "yaw": 84.8
    }
   ]
  },
@@ -1048,7 +1068,7 @@ const PUNTOS = [
  },
  {
   "id": "p052",
-  "nombre": "Punto 52",
+  "nombre": "Estacionamiento ED-F",
   "foto": "panoramas/IMG_20261107_145637_00_merged.jpg",
   "lat": 19.5851667,
   "lng": -99.2825,
@@ -1056,7 +1076,16 @@ const PUNTOS = [
   "norte": 152.4,
   "fecha": "2026-11-07 14:56",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p040",
+    "yaw": 136.6
+   },
+   {
+    "a": "p041",
+    "yaw": 46.8
+   }
+  ]
  },
  {
   "id": "p053",
@@ -1322,7 +1351,7 @@ const PUNTOS = [
  },
  {
   "id": "p068",
-  "nombre": "Punto 68",
+  "nombre": "cruce entre laboratorios ED_C",
   "foto": "panoramas/IMG_20261121_114037_00_merged.jpg",
   "lat": 19.5855833,
   "lng": -99.2828889,
@@ -1331,7 +1360,24 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 11:40",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p210",
+    "yaw": 85.6
+   },
+   {
+    "a": "p078",
+    "yaw": -84.2
+   },
+   {
+    "a": "p071",
+    "yaw": 1.5
+   },
+   {
+    "a": "p073",
+    "yaw": 174.5
+   }
+  ]
  },
  {
   "id": "p069",
@@ -1348,7 +1394,7 @@ const PUNTOS = [
  },
  {
   "id": "p070",
-  "nombre": "Punto 70",
+  "nombre": "laboratorio de quimica",
   "foto": "panoramas/IMG_20261121_114506_00_merged.jpg",
   "lat": 19.5856389,
   "lng": -99.2828056,
@@ -1357,11 +1403,16 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 11:45",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p071",
+    "yaw": -9.8
+   }
+  ]
  },
  {
   "id": "p071",
-  "nombre": "Punto 71",
+  "nombre": "casilleros planta baja",
   "foto": "panoramas/IMG_20261121_114616_00_merged.jpg",
   "lat": 19.5855556,
   "lng": -99.2828333,
@@ -1370,11 +1421,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 11:46",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p068",
+    "yaw": -97.2
+   },
+   {
+    "a": "p070",
+    "yaw": 113.8
+   }
+  ]
  },
  {
   "id": "p072",
-  "nombre": "Punto 72",
+  "nombre": "laboratorio de mediciones",
   "foto": "panoramas/IMG_20261121_114826_00_merged.jpg",
   "lat": 19.5855556,
   "lng": -99.2828056,
@@ -1387,7 +1447,7 @@ const PUNTOS = [
  },
  {
   "id": "p073",
-  "nombre": "Punto 73",
+  "nombre": "Exterior de laboratorios",
   "foto": "panoramas/IMG_20261121_115155_00_merged.jpg",
   "lat": 19.5856111,
   "lng": -99.2828611,
@@ -1396,11 +1456,24 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 11:51",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p068",
+    "yaw": 22.8
+   },
+   {
+    "a": "p074",
+    "yaw": 98
+   },
+   {
+    "a": "p076",
+    "yaw": -162.9
+   }
+  ]
  },
  {
   "id": "p074",
-  "nombre": "Punto 74",
+  "nombre": "Laboratorio de Ciencias Fisicas",
   "foto": "panoramas/IMG_20261121_115252_00_merged.jpg",
   "lat": 19.5855556,
   "lng": -99.2828611,
@@ -1409,11 +1482,15 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 11:52",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p073"
+   }
+  ]
  },
  {
   "id": "p075",
-  "nombre": "Punto 75",
+  "nombre": "Laboratorio de Ingenieria aplicada",
   "foto": "panoramas/IMG_20261121_115419_00_merged.jpg",
   "lat": 19.5856944,
   "lng": -99.283,
@@ -1422,11 +1499,16 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 11:54",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p076",
+    "yaw": 155.8
+   }
+  ]
  },
  {
   "id": "p076",
-  "nombre": "Punto 76",
+  "nombre": "Laboratorios de ingenieria",
   "foto": "panoramas/IMG_20261121_115501_00_merged.jpg",
   "lat": 19.5857222,
   "lng": -99.2829167,
@@ -1435,11 +1517,24 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 11:55",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p073",
+    "yaw": 171.9
+   },
+   {
+    "a": "p075",
+    "yaw": -131.3
+   },
+   {
+    "a": "p077",
+    "yaw": 64.3
+   }
+  ]
  },
  {
   "id": "p077",
-  "nombre": "Punto 77",
+  "nombre": "Laboratorio de automatizacion y control",
   "foto": "panoramas/IMG_20261121_115607_00_merged.jpg",
   "lat": 19.5857778,
   "lng": -99.2828889,
@@ -1448,11 +1543,16 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 11:56",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p076",
+    "yaw": 65.6
+   }
+  ]
  },
  {
   "id": "p078",
-  "nombre": "Punto 78",
+  "nombre": "escaleras",
   "foto": "panoramas/IMG_20261121_120119_00_merged.jpg",
   "lat": 19.5855833,
   "lng": -99.2827778,
@@ -1461,11 +1561,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 12:01",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p068",
+    "yaw": 119.7
+   },
+   {
+    "a": "p079",
+    "yaw": 173.8
+   }
+  ]
  },
  {
   "id": "p079",
-  "nombre": "Punto 79",
+  "nombre": "Talleres culturales",
   "foto": "panoramas/IMG_20261121_120210_00_merged.jpg",
   "lat": 19.5855278,
   "lng": -99.2828333,
@@ -1474,11 +1583,19 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 12:02",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p078",
+    "yaw": 166.8
+   },
+   {
+    "a": "p080"
+   }
+  ]
  },
  {
   "id": "p080",
-  "nombre": "Punto 80",
+  "nombre": "Taller Difusion Cultural",
   "foto": "panoramas/IMG_20261121_120259_00_merged.jpg",
   "lat": 19.5855278,
   "lng": -99.2827778,
@@ -1487,11 +1604,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 12:02",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p079",
+    "yaw": 130.7
+   },
+   {
+    "a": "p081",
+    "yaw": -98.2
+   }
+  ]
  },
  {
   "id": "p081",
-  "nombre": "Punto 81",
+  "nombre": "salon planta alta",
   "foto": "panoramas/IMG_20261121_120407_00_merged.jpg",
   "lat": 19.5855278,
   "lng": -99.2828056,
@@ -1500,7 +1626,12 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 12:04",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p080",
+    "yaw": 142.7
+   }
+  ]
  },
  {
   "id": "p082",
@@ -1515,10 +1646,12 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p036"
+    "a": "p036",
+    "yaw": -113.3
    },
    {
-    "a": "p083"
+    "a": "p083",
+    "yaw": 70
    }
   ]
  },
@@ -1535,16 +1668,20 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p082"
+    "a": "p082",
+    "yaw": -119.4
    },
    {
-    "a": "p085"
+    "a": "p085",
+    "yaw": -26.6
    },
    {
-    "a": "p087"
+    "a": "p087",
+    "yaw": 151.1
    },
    {
-    "a": "p088"
+    "a": "p088",
+    "yaw": 63.4
    }
   ]
  },
@@ -1574,10 +1711,12 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p083"
+    "a": "p083",
+    "yaw": -88.6
    },
    {
-    "a": "p086"
+    "a": "p086",
+    "yaw": -36.7
    }
   ]
  },
@@ -1594,13 +1733,14 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p085"
+    "a": "p085",
+    "yaw": -152.4
    }
   ]
  },
  {
   "id": "p087",
-  "nombre": "Punto 87",
+  "nombre": "Baños ED_D",
   "foto": "panoramas/IMG_20261121_121329_00_merged.jpg",
   "lat": 19.5850991,
   "lng": -99.2829283,
@@ -1611,7 +1751,8 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p083"
+    "a": "p083",
+    "yaw": -132.5
    }
   ]
  },
@@ -1628,10 +1769,12 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p083"
+    "a": "p083",
+    "yaw": 34.6
    },
    {
-    "a": "p089"
+    "a": "p089",
+    "yaw": 95.4
    }
   ]
  },
@@ -1648,13 +1791,22 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p088"
+    "a": "p088",
+    "yaw": -128.8
+   },
+   {
+    "a": "p090",
+    "yaw": 146.3
+   },
+   {
+    "a": "p092",
+    "yaw": -27.2
    }
   ]
  },
  {
   "id": "p090",
-  "nombre": "Punto 90",
+  "nombre": "Salones del D-205 al D-210",
   "foto": "panoramas/IMG_20261121_140655_00_merged.jpg",
   "lat": 19.5851944,
   "lng": -99.2827778,
@@ -1663,11 +1815,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 14:06",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p089",
+    "yaw": 81.9
+   },
+   {
+    "a": "p091",
+    "yaw": -98.1
+   }
+  ]
  },
  {
   "id": "p091",
-  "nombre": "Punto 91",
+  "nombre": "Salon D-207",
   "foto": "panoramas/IMG_20261121_140727_00_merged.jpg",
   "lat": 19.585209,
   "lng": -99.2828344,
@@ -1676,11 +1837,15 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 14:07",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p090"
+   }
+  ]
  },
  {
   "id": "p092",
-  "nombre": "Punto 92",
+  "nombre": "salones D-201 al D-204",
   "foto": "panoramas/IMG_20261121_140825_00_merged.jpg",
   "lat": 19.5850556,
   "lng": -99.283,
@@ -1689,11 +1854,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 14:08",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p093",
+    "yaw": -140.5
+   },
+   {
+    "a": "p089",
+    "yaw": -78.2
+   }
+  ]
  },
  {
   "id": "p093",
-  "nombre": "Punto 93",
+  "nombre": "Salon D-201",
   "foto": "panoramas/IMG_20261121_140909_00_merged.jpg",
   "lat": 19.5850833,
   "lng": -99.2829444,
@@ -1702,7 +1876,11 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-21 14:09",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p092"
+   }
+  ]
  },
  {
   "id": "p094",
@@ -3008,7 +3186,7 @@ const PUNTOS = [
  },
  {
   "id": "p168",
-  "nombre": "Punto 168",
+  "nombre": "Salon ED-F",
   "foto": "panoramas/IMG_20261120_110853_00_merged.jpg",
   "lat": 19.5850278,
   "lng": -99.2824167,
@@ -3017,11 +3195,16 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 11:08",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p169",
+    "yaw": 173.1
+   }
+  ]
  },
  {
   "id": "p169",
-  "nombre": "Punto 169",
+  "nombre": "Planta alta ED-F",
   "foto": "panoramas/IMG_20261120_110949_00_merged.jpg",
   "lat": 19.585,
   "lng": -99.2823611,
@@ -3030,11 +3213,24 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 11:09",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p170",
+    "yaw": 134.9
+   },
+   {
+    "a": "p168",
+    "yaw": -45.5
+   },
+   {
+    "a": "p171",
+    "yaw": 81.9
+   }
+  ]
  },
  {
   "id": "p170",
-  "nombre": "Punto 170",
+  "nombre": "Laboratorio de IA",
   "foto": "panoramas/IMG_20261120_111054_00_merged.jpg",
   "lat": 19.5850833,
   "lng": -99.2824167,
@@ -3043,11 +3239,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 11:10",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p171",
+    "yaw": 45.5
+   },
+   {
+    "a": "p169",
+    "yaw": -13.5
+   }
+  ]
  },
  {
   "id": "p171",
-  "nombre": "Punto 171",
+  "nombre": "ESCLAERAS",
   "foto": "panoramas/IMG_20261120_111214_00_merged.jpg",
   "lat": 19.5849722,
   "lng": -99.2823333,
@@ -3056,20 +3261,48 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 11:12",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p046",
+    "yaw": 54.9
+   },
+   {
+    "a": "p170"
+   },
+   {
+    "a": "p169"
+   }
+  ]
  },
  {
   "id": "p172",
-  "nombre": "Punto 172",
+  "nombre": "Entrada Edificio E",
   "foto": "panoramas/IMG_20261120_111554_00_merged.jpg",
-  "lat": 19.5850833,
-  "lng": -99.2833611,
+  "lat": 19.5850826,
+  "lng": -99.2833588,
   "angulo": 360,
   "norte": null,
   "interior": true,
   "fecha": "2026-11-20 11:15",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p034",
+    "yaw": -177.6
+   },
+   {
+    "a": "p174",
+    "yaw": -0.7
+   },
+   {
+    "a": "p202",
+    "yaw": 28.2
+   },
+   {
+    "a": "p203",
+    "yaw": -109.3
+   }
+  ]
  },
  {
   "id": "p173",
@@ -3086,7 +3319,7 @@ const PUNTOS = [
  },
  {
   "id": "p174",
-  "nombre": "Punto 174",
+  "nombre": "Escaleras",
   "foto": "panoramas/IMG_20261120_111929_00_merged.jpg",
   "lat": 19.5850278,
   "lng": -99.2833333,
@@ -3095,7 +3328,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 11:19",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p172",
+    "yaw": 84.7
+   },
+   {
+    "a": "p182",
+    "yaw": 139.7
+   },
+   {
+    "a": "p176",
+    "yaw": 159.5
+   }
+  ]
  },
  {
   "id": "p175",
@@ -3112,7 +3358,7 @@ const PUNTOS = [
  },
  {
   "id": "p176",
-  "nombre": "Punto 176",
+  "nombre": "Aula 1",
   "foto": "panoramas/IMG_20261120_112118_00_merged.jpg",
   "lat": 19.5849167,
   "lng": -99.2833056,
@@ -3121,20 +3367,41 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 11:21",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p182",
+    "yaw": 147.1
+   },
+   {
+    "a": "p174",
+    "yaw": 94.6
+   },
+   {
+    "a": "p177",
+    "yaw": 52.4
+   },
+   {
+    "a": "p180",
+    "yaw": -38.5
+   }
+  ]
  },
  {
   "id": "p177",
-  "nombre": "Punto 177",
+  "nombre": "Salon Planta alta",
   "foto": "panoramas/IMG_20261120_112159_00_merged.jpg",
-  "lat": 19.5849444,
-  "lng": -99.2833056,
+  "lat": 19.5849297,
+  "lng": -99.2833413,
   "angulo": 360,
   "norte": null,
   "interior": true,
   "fecha": "2026-11-20 11:21",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p176"
+   }
+  ]
  },
  {
   "id": "p178",
@@ -3151,7 +3418,7 @@ const PUNTOS = [
  },
  {
   "id": "p179",
-  "nombre": "Punto 179",
+  "nombre": "Salon Planta Baja",
   "foto": "panoramas/IMG_20261120_115357_00_merged.jpg",
   "lat": 19.5848611,
   "lng": -99.2831667,
@@ -3160,37 +3427,51 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 11:53",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p202",
+    "yaw": 14.1
+   }
+  ]
  },
  {
   "id": "p180",
-  "nombre": "Punto 180",
+  "nombre": "Oficiona de Heriberto",
   "foto": "panoramas/IMG_20261120_115517_00_merged.jpg",
-  "lat": 19.5848611,
-  "lng": -99.2831667,
+  "lat": 19.5848729,
+  "lng": -99.2832997,
   "angulo": 360,
   "norte": null,
   "interior": true,
   "fecha": "2026-11-20 11:55",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p176",
+    "yaw": 156.3
+   }
+  ]
  },
  {
   "id": "p181",
-  "nombre": "Punto 181",
+  "nombre": "Sait heriberto",
   "foto": "panoramas/IMG_20261120_115619_00_merged.jpg",
-  "lat": 19.5850278,
-  "lng": -99.2833611,
+  "lat": 19.5850283,
+  "lng": -99.2833668,
   "angulo": 360,
   "norte": null,
   "interior": true,
   "fecha": "2026-11-20 11:56",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p182"
+   }
+  ]
  },
  {
   "id": "p182",
-  "nombre": "Punto 182",
+  "nombre": "Taller de arquitectura de redes",
   "foto": "panoramas/IMG_20261120_115707_00_merged.jpg",
   "lat": 19.5849722,
   "lng": -99.2832778,
@@ -3199,7 +3480,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 11:57",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p174",
+    "yaw": -21.9
+   },
+   {
+    "a": "p181",
+    "yaw": 123.7
+   },
+   {
+    "a": "p176",
+    "yaw": -55.7
+   }
+  ]
  },
  {
   "id": "p183",
@@ -3541,7 +3835,7 @@ const PUNTOS = [
  },
  {
   "id": "p200",
-  "nombre": "Punto 200",
+  "nombre": "Entrada de Oficinas",
   "foto": "panoramas/IMG_20261120_130325_00_merged.jpg",
   "lat": 19.5848889,
   "lng": -99.2822778,
@@ -3550,11 +3844,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 13:03",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p046",
+    "yaw": 23.7
+   },
+   {
+    "a": "p201",
+    "yaw": 112.5
+   }
+  ]
  },
  {
   "id": "p201",
-  "nombre": "Punto 201",
+  "nombre": "OFICINAS",
   "foto": "panoramas/IMG_20261120_130411_00_merged.jpg",
   "lat": 19.5849167,
   "lng": -99.2823056,
@@ -3563,11 +3866,15 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 13:04",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p200"
+   }
+  ]
  },
  {
   "id": "p202",
-  "nombre": "Punto 202",
+  "nombre": "Salones planta baja",
   "foto": "panoramas/IMG_20261120_130955_00_merged.jpg",
   "lat": 19.5850278,
   "lng": -99.2832778,
@@ -3576,11 +3883,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 13:09",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p172",
+    "yaw": 54.3
+   },
+   {
+    "a": "p179",
+    "yaw": 84.2
+   }
+  ]
  },
  {
   "id": "p203",
-  "nombre": "Punto 203",
+  "nombre": "Entrada a Taller industrial",
   "foto": "panoramas/IMG_20261120_131507_00_merged.jpg",
   "lat": 19.5850278,
   "lng": -99.2832222,
@@ -3589,11 +3905,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 13:15",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p172",
+    "yaw": 90.3
+   },
+   {
+    "a": "p204",
+    "yaw": 3.4
+   }
+  ]
  },
  {
   "id": "p204",
-  "nombre": "Punto 204",
+  "nombre": "Rampa industrial",
   "foto": "panoramas/IMG_20261120_131601_00_merged.jpg",
   "lat": 19.585,
   "lng": -99.2832222,
@@ -3602,11 +3927,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 13:16",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p203",
+    "yaw": -148.5
+   },
+   {
+    "a": "p205",
+    "yaw": -49.7
+   }
+  ]
  },
  {
   "id": "p205",
-  "nombre": "Punto 205",
+  "nombre": "Oficinas ED-E",
   "foto": "panoramas/IMG_20261120_131658_00_merged.jpg",
   "lat": 19.5848889,
   "lng": -99.2832222,
@@ -3615,11 +3949,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 13:16",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p204",
+    "yaw": 113
+   },
+   {
+    "a": "p206",
+    "yaw": 6.5
+   }
+  ]
  },
  {
   "id": "p206",
-  "nombre": "Punto 206",
+  "nombre": "Taladro de banco",
   "foto": "panoramas/IMG_20261120_131750_00_merged.jpg",
   "lat": 19.5848611,
   "lng": -99.2832222,
@@ -3628,7 +3971,12 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 13:17",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p205",
+    "yaw": 117.7
+   }
+  ]
  },
  {
   "id": "p207",
@@ -3664,7 +4012,8 @@ const PUNTOS = [
     "a": "p209"
    },
    {
-    "a": "p210"
+    "a": "p210",
+    "yaw": 30.3
    },
    {
     "a": "p207"
@@ -3706,6 +4055,10 @@ const PUNTOS = [
    },
    {
     "a": "p211"
+   },
+   {
+    "a": "p068",
+    "yaw": -10.2
    }
   ]
  },
@@ -3789,7 +4142,7 @@ const PUNTOS = [
  },
  {
   "id": "p215",
-  "nombre": "Edificio B",
+  "nombre": " explanada Edificio B",
   "foto": "panoramas/IMG_20261120_152632_00_merged.jpg",
   "lat": 19.585823,
   "lng": -99.2832327,
@@ -3809,12 +4162,16 @@ const PUNTOS = [
    },
    {
     "a": "p227"
+   },
+   {
+    "a": "p216",
+    "yaw": 29.4
    }
   ]
  },
  {
   "id": "p216",
-  "nombre": "Punto 216",
+  "nombre": "entrada edificio B",
   "foto": "panoramas/IMG_20261120_152727_00_merged.jpg",
   "lat": 19.5858889,
   "lng": -99.2833333,
@@ -3823,11 +4180,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 15:27",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p215",
+    "yaw": -31.5
+   },
+   {
+    "a": "p217",
+    "yaw": 144.7
+   }
+  ]
  },
  {
   "id": "p217",
-  "nombre": "Punto 217",
+  "nombre": "cruce Edificio B",
   "foto": "panoramas/IMG_20261120_152834_00_merged.jpg",
   "lat": 19.586,
   "lng": -99.2833056,
@@ -3836,7 +4202,20 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 15:28",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p216",
+    "yaw": 16.8
+   },
+   {
+    "a": "p219",
+    "yaw": 105.1
+   },
+   {
+    "a": "p220",
+    "yaw": -147.3
+   }
+  ]
  },
  {
   "id": "p218",
@@ -3853,7 +4232,7 @@ const PUNTOS = [
  },
  {
   "id": "p219",
-  "nombre": "Punto 219",
+  "nombre": "salones planta baja",
   "foto": "panoramas/IMG_20261120_153220_00_merged.jpg",
   "lat": 19.5859167,
   "lng": -99.2833889,
@@ -3862,11 +4241,16 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 15:32",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p217",
+    "yaw": 20.7
+   }
+  ]
  },
  {
   "id": "p220",
-  "nombre": "Punto 220",
+  "nombre": "Escaleras ",
   "foto": "panoramas/IMG_20261120_153352_00_merged.jpg",
   "lat": 19.5859722,
   "lng": -99.2833611,
@@ -3875,11 +4259,18 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 15:33",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p224"
+   },
+   {
+    "a": "p217"
+   }
+  ]
  },
  {
   "id": "p221",
-  "nombre": "Punto 221",
+  "nombre": "baños planta alta",
   "foto": "panoramas/IMG_20261120_153610_00_merged.jpg",
   "lat": 19.586,
   "lng": -99.2832778,
@@ -3888,11 +4279,24 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 15:36",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p224",
+    "yaw": 93.7
+   },
+   {
+    "a": "p222",
+    "yaw": -87.4
+   },
+   {
+    "a": "p225",
+    "yaw": -15.5
+   }
+  ]
  },
  {
   "id": "p222",
-  "nombre": "Punto 222",
+  "nombre": "Enfermeria",
   "foto": "panoramas/IMG_20261120_153719_00_merged.jpg",
   "lat": 19.5859722,
   "lng": -99.28325,
@@ -3901,11 +4305,16 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 15:37",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p221",
+    "yaw": 97.5
+   }
+  ]
  },
  {
   "id": "p223",
-  "nombre": "Punto 223",
+  "nombre": "salones planta alta",
   "foto": "panoramas/IMG_20261120_153943_00_merged.jpg",
   "lat": 19.5858889,
   "lng": -99.2833889,
@@ -3914,11 +4323,16 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 15:39",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p224",
+    "yaw": -175.4
+   }
+  ]
  },
  {
   "id": "p224",
-  "nombre": "Punto 224",
+  "nombre": "Centro planta alta",
   "foto": "panoramas/IMG_20261120_154115_00_merged.jpg",
   "lat": 19.5859722,
   "lng": -99.2832778,
@@ -3927,11 +4341,24 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 15:41",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p223",
+    "yaw": 110.3
+   },
+   {
+    "a": "p221",
+    "yaw": -67.6
+   },
+   {
+    "a": "p220",
+    "yaw": -166.8
+   }
+  ]
  },
  {
   "id": "p225",
-  "nombre": "Punto 225",
+  "nombre": "Salón  B-210",
   "foto": "panoramas/IMG_20261120_154257_00_merged.jpg",
   "lat": 19.5859444,
   "lng": -99.2833333,
@@ -3940,7 +4367,12 @@ const PUNTOS = [
   "interior": true,
   "fecha": "2026-11-20 15:42",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p221",
+    "yaw": 92.7
+   }
+  ]
  },
  {
   "id": "p226",
