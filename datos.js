@@ -266,7 +266,7 @@ const PUNTOS = [
  },
  {
   "id": "p014",
-  "nombre": "INTERIOR_BASQUE_DOS",
+  "nombre": "INTERIOR_BASQUET_DOS",
   "foto": "panoramas/IMG_20261107_130059_00_merged.jpg",
   "lat": 19.5836111,
   "lng": -99.2840278,
@@ -306,7 +306,7 @@ const PUNTOS = [
  },
  {
   "id": "p016",
-  "nombre": "BASQUET_UNO",
+  "nombre": "BÁSQUET_UNO",
   "foto": "panoramas/IMG_20261107_130601_00_merged.jpg",
   "lat": 19.5843056,
   "lng": -99.2843056,
@@ -1158,7 +1158,7 @@ const PUNTOS = [
  },
  {
   "id": "p057",
-  "nombre": "ESTACIONAMIENTO_CAFETERIA",
+  "nombre": "ESTACIONAMIENTO_CAFETERÍA",
   "foto": "panoramas/IMG_20261121_112307_00_merged.jpg",
   "lat": 19.58625,
   "lng": -99.2838333,
@@ -1178,7 +1178,7 @@ const PUNTOS = [
  },
  {
   "id": "p058",
-  "nombre": "ESTACIONAMIENTO_CAFETERIA_UNO",
+  "nombre": "ESTACIONAMIENTO_CAFETERÍA_UNO",
   "foto": "panoramas/IMG_20261121_112404_00_merged.jpg",
   "lat": 19.5862778,
   "lng": -99.2838333,
@@ -1319,7 +1319,7 @@ const PUNTOS = [
  },
  {
   "id": "p066",
-  "nombre": "CAMINO AL ESTACIONAMIENTO UNO  ",
+  "nombre": "CAMINO AL ESTACIONAMIENTO UNO",
   "foto": "panoramas/IMG_20261121_113420_00_merged.jpg",
   "lat": 19.5861933,
   "lng": -99.2833561,
@@ -1351,7 +1351,7 @@ const PUNTOS = [
  },
  {
   "id": "p068",
-  "nombre": "cruce entre laboratorios ED_C",
+  "nombre": "Cruce entre laboratorios ED_C",
   "foto": "panoramas/IMG_20261121_114037_00_merged.jpg",
   "lat": 19.5855833,
   "lng": -99.2828889,
@@ -1394,7 +1394,7 @@ const PUNTOS = [
  },
  {
   "id": "p070",
-  "nombre": "laboratorio de quimica",
+  "nombre": "Laboratorio de química",
   "foto": "panoramas/IMG_20261121_114506_00_merged.jpg",
   "lat": 19.5856389,
   "lng": -99.2828056,
@@ -1412,7 +1412,7 @@ const PUNTOS = [
  },
  {
   "id": "p071",
-  "nombre": "casilleros planta baja",
+  "nombre": "Casilleros planta baja",
   "foto": "panoramas/IMG_20261121_114616_00_merged.jpg",
   "lat": 19.5855556,
   "lng": -99.2828333,
@@ -1434,7 +1434,7 @@ const PUNTOS = [
  },
  {
   "id": "p072",
-  "nombre": "laboratorio de mediciones",
+  "nombre": "Laboratorio de mediciones",
   "foto": "panoramas/IMG_20261121_114826_00_merged.jpg",
   "lat": 19.5855556,
   "lng": -99.2828056,
@@ -1473,7 +1473,7 @@ const PUNTOS = [
  },
  {
   "id": "p074",
-  "nombre": "Laboratorio de Ciencias Fisicas",
+  "nombre": "Laboratorio de Ciencias Físicas",
   "foto": "panoramas/IMG_20261121_115252_00_merged.jpg",
   "lat": 19.5855556,
   "lng": -99.2828611,
@@ -1490,7 +1490,7 @@ const PUNTOS = [
  },
  {
   "id": "p075",
-  "nombre": "Laboratorio de Ingenieria aplicada",
+  "nombre": "Laboratorio de Ingeniería aplicada",
   "foto": "panoramas/IMG_20261121_115419_00_merged.jpg",
   "lat": 19.5856944,
   "lng": -99.283,
@@ -1508,7 +1508,7 @@ const PUNTOS = [
  },
  {
   "id": "p076",
-  "nombre": "Laboratorios de ingenieria",
+  "nombre": "Laboratorios de ingeniería",
   "foto": "panoramas/IMG_20261121_115501_00_merged.jpg",
   "lat": 19.5857222,
   "lng": -99.2829167,
@@ -1534,7 +1534,7 @@ const PUNTOS = [
  },
  {
   "id": "p077",
-  "nombre": "Laboratorio de automatizacion y control",
+  "nombre": "Laboratorio de automatización y control",
   "foto": "panoramas/IMG_20261121_115607_00_merged.jpg",
   "lat": 19.5857778,
   "lng": -99.2828889,
@@ -1552,7 +1552,7 @@ const PUNTOS = [
  },
  {
   "id": "p078",
-  "nombre": "escaleras",
+  "nombre": "Escaleras",
   "foto": "panoramas/IMG_20261121_120119_00_merged.jpg",
   "lat": 19.5855833,
   "lng": -99.2827778,
@@ -1595,7 +1595,7 @@ const PUNTOS = [
  },
  {
   "id": "p080",
-  "nombre": "Taller Difusion Cultural",
+  "nombre": "Taller Difusión Cultural",
   "foto": "panoramas/IMG_20261121_120259_00_merged.jpg",
   "lat": 19.5855278,
   "lng": -99.2827778,
@@ -1617,7 +1617,7 @@ const PUNTOS = [
  },
  {
   "id": "p081",
-  "nombre": "salon planta alta",
+  "nombre": "Salón planta alta",
   "foto": "panoramas/IMG_20261121_120407_00_merged.jpg",
   "lat": 19.5855278,
   "lng": -99.2828056,
@@ -1700,7 +1700,7 @@ const PUNTOS = [
  },
  {
   "id": "p085",
-  "nombre": "DAL,Laboratorios Diguitales de idiomas",
+  "nombre": "DAL, Laboratorios Digitales de Idiomas",
   "foto": "panoramas/IMG_20261121_121123_00_merged.jpg",
   "lat": 19.5851572,
   "lng": -99.2828397,
@@ -1722,7 +1722,7 @@ const PUNTOS = [
  },
  {
   "id": "p086",
-  "nombre": "Laboratorio diguital de idiomas Sala-B",
+  "nombre": "Laboratorio Digital de Idiomas Sala B",
   "foto": "panoramas/IMG_20261121_121158_00_merged.jpg",
   "lat": 19.5851875,
   "lng": -99.2828585,
@@ -1828,7 +1828,7 @@ const PUNTOS = [
  },
  {
   "id": "p091",
-  "nombre": "Salon D-207",
+  "nombre": "Salón D-207",
   "foto": "panoramas/IMG_20261121_140727_00_merged.jpg",
   "lat": 19.585209,
   "lng": -99.2828344,
@@ -1845,7 +1845,7 @@ const PUNTOS = [
  },
  {
   "id": "p092",
-  "nombre": "salones D-201 al D-204",
+  "nombre": "Salones D-201 al D-204",
   "foto": "panoramas/IMG_20261121_140825_00_merged.jpg",
   "lat": 19.5850556,
   "lng": -99.283,
@@ -1867,7 +1867,7 @@ const PUNTOS = [
  },
  {
   "id": "p093",
-  "nombre": "Salon D-201",
+  "nombre": "Salón D-201",
   "foto": "panoramas/IMG_20261121_140909_00_merged.jpg",
   "lat": 19.5850833,
   "lng": -99.2829444,
@@ -1884,7 +1884,7 @@ const PUNTOS = [
  },
  {
   "id": "p094",
-  "nombre": "ENTRADA CASCO ",
+  "nombre": "ENTRADA CASCO",
   "foto": "panoramas/IMG_20261121_141235_00_merged.jpg",
   "lat": 19.58575,
   "lng": -99.2836944,
@@ -1916,7 +1916,7 @@ const PUNTOS = [
  },
  {
   "id": "p095",
-  "nombre": "CEFETERIA CENTRO",
+  "nombre": "CAFETERÍA CENTRO",
   "foto": "panoramas/IMG_20261121_141340_00_merged.jpg",
   "lat": 19.5858611,
   "lng": -99.2837222,
@@ -1966,7 +1966,7 @@ const PUNTOS = [
  },
  {
   "id": "p097",
-  "nombre": "RAMPA DE CAFETERIA",
+  "nombre": "RAMPA DE CAFETERÍA",
   "foto": "panoramas/IMG_20261121_141532_00_merged.jpg",
   "lat": 19.5858889,
   "lng": -99.2836667,
@@ -2004,7 +2004,7 @@ const PUNTOS = [
  },
  {
   "id": "p099",
-  "nombre": "CAMINO AL ESTACIONAMIENTO ",
+  "nombre": "CAMINO AL ESTACIONAMIENTO",
   "foto": "panoramas/IMG_20261121_141714_00_merged.jpg",
   "lat": 19.5859444,
   "lng": -99.2836389,
@@ -2029,7 +2029,7 @@ const PUNTOS = [
  },
  {
   "id": "p100",
-  "nombre": "RAMPA CAFETERIA DOS",
+  "nombre": "RAMPA CAFETERÍA DOS",
   "foto": "panoramas/IMG_20261121_141837_00_merged.jpg",
   "lat": 19.5860833,
   "lng": -99.2838333,
@@ -2054,7 +2054,7 @@ const PUNTOS = [
  },
  {
   "id": "p101",
-  "nombre": "RAMPA CEFETERIA ",
+  "nombre": "RAMPA CAFETERÍA",
   "foto": "panoramas/IMG_20261121_141936_00_merged.jpg",
   "lat": 19.5860556,
   "lng": -99.2838056,
@@ -2087,7 +2087,7 @@ const PUNTOS = [
  },
  {
   "id": "p102",
-  "nombre": "LATERAL DE CAFETERIA ",
+  "nombre": "LATERAL DE CAFETERÍA",
   "foto": "panoramas/IMG_20261121_142034_00_merged.jpg",
   "lat": 19.5859444,
   "lng": -99.2840278,
@@ -2108,7 +2108,7 @@ const PUNTOS = [
  },
  {
   "id": "p103",
-  "nombre": "ZONA ALTA CAFETERIA ",
+  "nombre": "ZONA ALTA CAFETERÍA",
   "foto": "panoramas/IMG_20261121_142210_00_merged.jpg",
   "lat": 19.5859167,
   "lng": -99.2837778,
@@ -2126,7 +2126,7 @@ const PUNTOS = [
  },
  {
   "id": "p104",
-  "nombre": "CAFETERIA ZONA DERECHA",
+  "nombre": "CAFETERÍA ZONA DERECHA",
   "foto": "panoramas/IMG_20261121_142452_00_merged.jpg",
   "lat": 19.5858056,
   "lng": -99.2837778,
@@ -2151,7 +2151,7 @@ const PUNTOS = [
  },
  {
   "id": "p105",
-  "nombre": "CAFETERIA ZONA IZQUIERDA",
+  "nombre": "CAFETERÍA ZONA IZQUIERDA",
   "foto": "panoramas/IMG_20261121_142555_00_merged.jpg",
   "lat": 19.5858611,
   "lng": -99.2837778,
@@ -2296,7 +2296,7 @@ const PUNTOS = [
  },
  {
   "id": "p113",
-  "nombre": "ENTRADA INSTITUCIONAL ",
+  "nombre": "ENTRADA INSTITUCIONAL",
   "foto": "panoramas/IMG_20261121_144006_00_merged.jpg",
   "lat": 19.5880278,
   "lng": -99.2820278,
@@ -2730,7 +2730,7 @@ const PUNTOS = [
  },
  {
   "id": "p146",
-  "nombre": "Entrada Auditrio",
+  "nombre": "Entrada Auditorio",
   "foto": "panoramas/IMG_20261120_081852_00_merged.jpg",
   "lat": 19.5849444,
   "lng": -99.2843056,
@@ -2858,7 +2858,7 @@ const PUNTOS = [
  },
  {
   "id": "p152",
-  "nombre": "COODINADORA_ADMINISTRACION",
+  "nombre": "COORDINADORA_ADMINISTRACIÓN",
   "foto": "panoramas/IMG_20261120_082728_00_merged.jpg",
   "lat": 19.5840278,
   "lng": -99.2845278,
@@ -2911,7 +2911,7 @@ const PUNTOS = [
  },
  {
   "id": "p155",
-  "nombre": "CENTRO EVALUADOR ",
+  "nombre": "CENTRO EVALUADOR",
   "foto": "panoramas/IMG_20261120_083310_00_merged.jpg",
   "lat": 19.5841389,
   "lng": -99.2847222,
@@ -2929,7 +2929,7 @@ const PUNTOS = [
  },
  {
   "id": "p156",
-  "nombre": "CAMINO_COORDINACION_DEPORTES",
+  "nombre": "CAMINO_COORDINACIÓN_DEPORTES",
   "foto": "panoramas/IMG_20261120_083515_00_merged.jpg",
   "lat": 19.5842778,
   "lng": -99.2844444,
@@ -2953,7 +2953,7 @@ const PUNTOS = [
  },
  {
   "id": "p157",
-  "nombre": "LATERAL_BASQUET_UNO",
+  "nombre": "LATERAL_BÁSQUET_UNO",
   "foto": "panoramas/IMG_20261120_083739_00_merged.jpg",
   "lat": 19.5839722,
   "lng": -99.2843333,
@@ -2999,7 +2999,7 @@ const PUNTOS = [
  },
  {
   "id": "p159",
-  "nombre": "VOLLEYBALL arena",
+  "nombre": "VOLLEYBALL ARENA",
   "foto": "panoramas/IMG_20261120_084034_00_merged.jpg",
   "lat": 19.5835556,
   "lng": -99.2843056,
@@ -3186,7 +3186,7 @@ const PUNTOS = [
  },
  {
   "id": "p168",
-  "nombre": "Salon ED-F",
+  "nombre": "Salón ED-F",
   "foto": "panoramas/IMG_20261120_110853_00_merged.jpg",
   "lat": 19.5850278,
   "lng": -99.2824167,
@@ -3252,7 +3252,7 @@ const PUNTOS = [
  },
  {
   "id": "p171",
-  "nombre": "ESCLAERAS",
+  "nombre": "Escaleras",
   "foto": "panoramas/IMG_20261120_111214_00_merged.jpg",
   "lat": 19.5849722,
   "lng": -99.2823333,
@@ -3388,7 +3388,7 @@ const PUNTOS = [
  },
  {
   "id": "p177",
-  "nombre": "Salon Planta alta",
+  "nombre": "Salón planta alta",
   "foto": "panoramas/IMG_20261120_112159_00_merged.jpg",
   "lat": 19.5849297,
   "lng": -99.2833413,
@@ -3418,7 +3418,7 @@ const PUNTOS = [
  },
  {
   "id": "p179",
-  "nombre": "Salon Planta Baja",
+  "nombre": "Salón planta baja",
   "foto": "panoramas/IMG_20261120_115357_00_merged.jpg",
   "lat": 19.5848611,
   "lng": -99.2831667,
@@ -3436,7 +3436,7 @@ const PUNTOS = [
  },
  {
   "id": "p180",
-  "nombre": "Oficiona de Heriberto",
+  "nombre": "Oficina de Heriberto",
   "foto": "panoramas/IMG_20261120_115517_00_merged.jpg",
   "lat": 19.5848729,
   "lng": -99.2832997,
@@ -3454,7 +3454,7 @@ const PUNTOS = [
  },
  {
   "id": "p181",
-  "nombre": "Sait heriberto",
+  "nombre": "Sait Heriberto",
   "foto": "panoramas/IMG_20261120_115619_00_merged.jpg",
   "lat": 19.5850283,
   "lng": -99.2833668,
@@ -3615,7 +3615,7 @@ const PUNTOS = [
  },
  {
   "id": "p189",
-  "nombre": "ALMACEN_DEPORTES",
+  "nombre": "ALMACÉN_DEPORTES",
   "foto": "panoramas/IMG_20261120_124355_00_merged.jpg",
   "lat": 19.5840556,
   "lng": -99.2845556,
@@ -4142,7 +4142,7 @@ const PUNTOS = [
  },
  {
   "id": "p215",
-  "nombre": " explanada Edificio B",
+  "nombre": "Explanada Edificio B",
   "foto": "panoramas/IMG_20261120_152632_00_merged.jpg",
   "lat": 19.585823,
   "lng": -99.2832327,
@@ -4171,7 +4171,7 @@ const PUNTOS = [
  },
  {
   "id": "p216",
-  "nombre": "entrada edificio B",
+  "nombre": "Entrada Edificio B",
   "foto": "panoramas/IMG_20261120_152727_00_merged.jpg",
   "lat": 19.5858889,
   "lng": -99.2833333,
@@ -4193,7 +4193,7 @@ const PUNTOS = [
  },
  {
   "id": "p217",
-  "nombre": "cruce Edificio B",
+  "nombre": "Cruce Edificio B",
   "foto": "panoramas/IMG_20261120_152834_00_merged.jpg",
   "lat": 19.586,
   "lng": -99.2833056,
@@ -4232,7 +4232,7 @@ const PUNTOS = [
  },
  {
   "id": "p219",
-  "nombre": "salones planta baja",
+  "nombre": "Salones planta baja",
   "foto": "panoramas/IMG_20261120_153220_00_merged.jpg",
   "lat": 19.5859167,
   "lng": -99.2833889,
@@ -4250,7 +4250,7 @@ const PUNTOS = [
  },
  {
   "id": "p220",
-  "nombre": "Escaleras ",
+  "nombre": "Escaleras",
   "foto": "panoramas/IMG_20261120_153352_00_merged.jpg",
   "lat": 19.5859722,
   "lng": -99.2833611,
@@ -4270,7 +4270,7 @@ const PUNTOS = [
  },
  {
   "id": "p221",
-  "nombre": "baños planta alta",
+  "nombre": "Baños planta alta",
   "foto": "panoramas/IMG_20261120_153610_00_merged.jpg",
   "lat": 19.586,
   "lng": -99.2832778,
@@ -4296,7 +4296,7 @@ const PUNTOS = [
  },
  {
   "id": "p222",
-  "nombre": "Enfermeria",
+  "nombre": "Enfermería",
   "foto": "panoramas/IMG_20261120_153719_00_merged.jpg",
   "lat": 19.5859722,
   "lng": -99.28325,
@@ -4314,7 +4314,7 @@ const PUNTOS = [
  },
  {
   "id": "p223",
-  "nombre": "salones planta alta",
+  "nombre": "Salones planta alta",
   "foto": "panoramas/IMG_20261120_153943_00_merged.jpg",
   "lat": 19.5858889,
   "lng": -99.2833889,
@@ -4358,7 +4358,7 @@ const PUNTOS = [
  },
  {
   "id": "p225",
-  "nombre": "Salón  B-210",
+  "nombre": "Salón B-210",
   "foto": "panoramas/IMG_20261120_154257_00_merged.jpg",
   "lat": 19.5859444,
   "lng": -99.2833333,
@@ -4699,7 +4699,7 @@ const PUNTOS = [
  },
  {
   "id": "p242",
-  "nombre": "Hacia la chancha de voleiball",
+  "nombre": "Hacia la cancha de voleibol",
   "foto": "panoramas/IMG_20261120_160543_00_merged.jpg",
   "lat": 19.5855703,
   "lng": -99.2840213,
@@ -4795,7 +4795,7 @@ const PUNTOS = [
  },
  {
   "id": "p246",
-  "nombre": "DEPARTAMENTO EVALUACION PROFESIONA",
+  "nombre": "DEPARTAMENTO DE EVALUACIÓN PROFESIONAL",
   "foto": "panoramas/IMG_20261120_161251_00_merged.jpg",
   "lat": 19.5857222,
   "lng": -99.2841944,
@@ -4834,7 +4834,7 @@ const PUNTOS = [
  },
  {
   "id": "p248",
-  "nombre": "EXTENSION Y VINCULACION ",
+  "nombre": "EXTENSIÓN Y VINCULACIÓN",
   "foto": "panoramas/IMG_20261120_161720_00_merged.jpg",
   "lat": 19.5857222,
   "lng": -99.2843056,
@@ -4931,7 +4931,7 @@ const PUNTOS = [
  },
  {
   "id": "p253",
-  "nombre": "ESCALERAS PUNTO CENTRAL ",
+  "nombre": "ESCALERAS PUNTO CENTRAL",
   "foto": "panoramas/IMG_20261120_162546_00_merged.jpg",
   "lat": 19.5858056,
   "lng": -99.2841667,
@@ -5000,7 +5000,7 @@ const PUNTOS = [
  },
  {
   "id": "p257",
-  "nombre": "SALON DE REDES",
+  "nombre": "SALÓN DE REDES",
   "foto": "panoramas/IMG_20261120_163058_00_merged.jpg",
   "lat": 19.5858333,
   "lng": -99.2840278,
