@@ -1,7 +1,7 @@
-// Recorrido 360 · editado el 2/12/2026, 6:54:55 p.m.
+// Recorrido 360 · editado el 2/12/2026, 7:12:22 p.m.
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
-const VERSION_DATOS = '1796259295128';
+const VERSION_DATOS = '1796260342236';
 const INICIO = 'p243';
 const PUNTOS = [
  {
@@ -1319,9 +1319,6 @@ const PUNTOS = [
    },
    {
     "a": "p063"
-   },
-   {
-    "a": "p262"
    }
   ]
  },
@@ -5117,98 +5114,53 @@ const PUNTOS = [
   "id": "p262",
   "nombre": "Punto 262",
   "foto": "panoramas/IMG_20261130_094925_cel.jpg",
-  "lat": 19.5862818,
-  "lng": -99.2830345,
+  "lat": 19.5860985,
+  "lng": -99.2828947,
   "angulo": 360,
   "norte": 321.1,
   "revisar": true,
   "fecha": "2026-11-30 09:49",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p064"
-   },
-   {
-    "a": "p263"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p263",
   "nombre": "Punto 263",
   "foto": "panoramas/IMG_20261130_095046_cel.jpg",
-  "lat": 19.5863628,
-  "lng": -99.2829381,
+  "lat": 19.5864118,
+  "lng": -99.2831415,
   "angulo": 360,
   "norte": 315.7,
   "revisar": true,
   "fecha": "2026-11-30 09:50",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p262"
-   },
-   {
-    "a": "p264"
-   }
-  ]
- },
- {
-  "id": "p264",
-  "nombre": "Punto 264",
-  "foto": "panoramas/IMG_20261130_095311_cel.jpg",
-  "lat": 19.5864134,
-  "lng": -99.2827881,
-  "angulo": 360,
-  "norte": 316,
-  "revisar": true,
-  "fecha": "2026-11-30 09:53",
-  "descripcion": "",
-  "caminos": [
-   {
-    "a": "p263"
-   },
-   {
-    "a": "p265"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p265",
   "nombre": "Punto 265",
   "foto": "panoramas/IMG_20261130_095344_cel.jpg",
-  "lat": 19.5864296,
-  "lng": -99.282756,
+  "lat": 19.5864118,
+  "lng": -99.2829323,
   "angulo": 360,
   "norte": 316.3,
   "revisar": true,
   "fecha": "2026-11-30 09:53",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p264"
-   },
-   {
-    "a": "p266"
-   }
-  ]
+  "caminos": []
  },
  {
   "id": "p266",
   "nombre": "Punto 266",
   "foto": "panoramas/IMG_20261130_095449_cel.jpg",
-  "lat": 19.5862818,
-  "lng": -99.2826596,
+  "lat": 19.5861743,
+  "lng": -99.2826962,
   "angulo": 360,
   "norte": 316.5,
   "revisar": true,
   "fecha": "2026-11-30 09:54",
   "descripcion": "",
-  "caminos": [
-   {
-    "a": "p265"
-   }
-  ]
+  "caminos": []
  }
 ];
 
