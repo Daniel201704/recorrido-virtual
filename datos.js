@@ -1319,6 +1319,9 @@ const PUNTOS = [
    },
    {
     "a": "p063"
+   },
+   {
+    "a": "p262"
    }
   ]
  },
@@ -5107,6 +5110,103 @@ const PUNTOS = [
    },
    {
     "a": "p243"
+   }
+  ]
+ },
+ {
+  "id": "p262",
+  "nombre": "Punto 262",
+  "foto": "panoramas/IMG_20261130_094925_cel.jpg",
+  "lat": 19.5862818,
+  "lng": -99.2830345,
+  "angulo": 360,
+  "norte": 321.1,
+  "revisar": true,
+  "fecha": "2026-11-30 09:49",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p064"
+   },
+   {
+    "a": "p263"
+   }
+  ]
+ },
+ {
+  "id": "p263",
+  "nombre": "Punto 263",
+  "foto": "panoramas/IMG_20261130_095046_cel.jpg",
+  "lat": 19.5863628,
+  "lng": -99.2829381,
+  "angulo": 360,
+  "norte": 315.7,
+  "revisar": true,
+  "fecha": "2026-11-30 09:50",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p262"
+   },
+   {
+    "a": "p264"
+   }
+  ]
+ },
+ {
+  "id": "p264",
+  "nombre": "Punto 264",
+  "foto": "panoramas/IMG_20261130_095311_cel.jpg",
+  "lat": 19.5864134,
+  "lng": -99.2827881,
+  "angulo": 360,
+  "norte": 316,
+  "revisar": true,
+  "fecha": "2026-11-30 09:53",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p263"
+   },
+   {
+    "a": "p265"
+   }
+  ]
+ },
+ {
+  "id": "p265",
+  "nombre": "Punto 265",
+  "foto": "panoramas/IMG_20261130_095344_cel.jpg",
+  "lat": 19.5864296,
+  "lng": -99.282756,
+  "angulo": 360,
+  "norte": 316.3,
+  "revisar": true,
+  "fecha": "2026-11-30 09:53",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p264"
+   },
+   {
+    "a": "p266"
+   }
+  ]
+ },
+ {
+  "id": "p266",
+  "nombre": "Punto 266",
+  "foto": "panoramas/IMG_20261130_095449_cel.jpg",
+  "lat": 19.5862818,
+  "lng": -99.2826596,
+  "angulo": 360,
+  "norte": 316.5,
+  "revisar": true,
+  "fecha": "2026-11-30 09:54",
+  "descripcion": "",
+  "caminos": [
+   {
+    "a": "p265"
    }
   ]
  }
