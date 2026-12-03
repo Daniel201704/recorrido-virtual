@@ -1,7 +1,7 @@
-// Recorrido 360 · editado el 3/12/2026, 4:46:16 p.m.
+// Recorrido 360 · editado el 3/12/2026, 6:34:47 p.m.
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
-const VERSION_DATOS = '1796337976501';
+const VERSION_DATOS = '1796344487874';
 const INICIO = 'p243';
 const PUNTOS = [
  {
@@ -776,14 +776,14 @@ const PUNTOS = [
  },
  {
   "id": "p038",
-  "nombre": "Punto 38",
+  "nombre": "",
   "foto": "panoramas/IMG_20261107_143842_00_merged.jpg",
   "lat": 19.5853505,
   "lng": -99.2827043,
   "angulo": 360,
   "norte": 85,
   "fecha": "2026-11-07 14:38",
-  "descripcion": "",
+  "descripcion": "Desarrollo Empresarial",
   "caminos": [
    {
     "a": "p037"
@@ -798,7 +798,7 @@ const PUNTOS = [
  },
  {
   "id": "p039",
-  "nombre": "Punto 39",
+  "nombre": "Incubadora De Negocios",
   "foto": "panoramas/IMG_20261107_143932_00_merged.jpg",
   "lat": 19.5853379,
   "lng": -99.2826211,
