@@ -1,7 +1,7 @@
-// Recorrido 360 · editado el 2/12/2026, 7:02:39 p.m.
+// Recorrido 360 · editado el 3/12/2026, 4:32:54 p.m.
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
-const VERSION_DATOS = '1796259759635';
+const VERSION_DATOS = '1796337174490';
 const INICIO = 'p243';
 const PUNTOS = [
  {
@@ -4775,9 +4775,6 @@ const PUNTOS = [
   "descripcion": "",
   "caminos": [
    {
-    "a": "p244"
-   },
-   {
     "a": "p261"
    },
    {
@@ -4785,6 +4782,9 @@ const PUNTOS = [
    },
    {
     "a": "p242"
+   },
+   {
+    "a": "p244"
    }
   ]
  },
@@ -4795,7 +4795,7 @@ const PUNTOS = [
   "lat": 19.5857222,
   "lng": -99.2841389,
   "angulo": 360,
-  "norte": null,
+  "norte": 180,
   "interior": true,
   "fecha": "2026-11-20 16:08",
   "descripcion": "",
