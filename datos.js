@@ -1,7 +1,7 @@
-// Recorrido 360 · editado el 2/12/2026, 7:12:22 p.m.
+// Recorrido 360 · editado el 2/12/2026, 7:02:39 p.m.
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
-const VERSION_DATOS = '1796260342236';
+const VERSION_DATOS = '1796259759635';
 const INICIO = 'p243';
 const PUNTOS = [
  {
@@ -1084,6 +1084,9 @@ const PUNTOS = [
    {
     "a": "p041",
     "yaw": 46.8
+   },
+   {
+    "a": "p053"
    }
   ]
  },
@@ -1094,10 +1097,17 @@ const PUNTOS = [
   "lat": 19.5852778,
   "lng": -99.2823889,
   "angulo": 360,
-  "norte": null,
+  "norte": 278,
   "fecha": "2026-11-07 14:57",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p262"
+   },
+   {
+    "a": "p052"
+   }
+  ]
  },
  {
   "id": "p054",
@@ -1243,6 +1253,9 @@ const PUNTOS = [
   "caminos": [
    {
     "a": "p059"
+   },
+   {
+    "a": "p263"
    }
   ]
  },
@@ -1281,6 +1294,9 @@ const PUNTOS = [
    },
    {
     "a": "p061"
+   },
+   {
+    "a": "p263"
    }
   ]
  },
@@ -4477,6 +4493,9 @@ const PUNTOS = [
    },
    {
     "a": "p228"
+   },
+   {
+    "a": "p262"
    }
   ]
  },
@@ -5121,20 +5140,46 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-30 09:49",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p263"
+   },
+   {
+    "a": "p229"
+   },
+   {
+    "a": "p266"
+   },
+   {
+    "a": "p053"
+   }
+  ]
  },
  {
   "id": "p263",
   "nombre": "Punto 263",
   "foto": "panoramas/IMG_20261130_095046_cel.jpg",
-  "lat": 19.5864118,
-  "lng": -99.2831415,
+  "lat": 19.586379,
+  "lng": -99.283112,
   "angulo": 360,
-  "norte": 315.7,
+  "norte": 311,
   "revisar": true,
   "fecha": "2026-11-30 09:50",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p062"
+   },
+   {
+    "a": "p060"
+   },
+   {
+    "a": "p262"
+   },
+   {
+    "a": "p265"
+   }
+  ]
  },
  {
   "id": "p265",
@@ -5147,7 +5192,11 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-30 09:53",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p263"
+   }
+  ]
  },
  {
   "id": "p266",
@@ -5160,7 +5209,11 @@ const PUNTOS = [
   "revisar": true,
   "fecha": "2026-11-30 09:54",
   "descripcion": "",
-  "caminos": []
+  "caminos": [
+   {
+    "a": "p262"
+   }
+  ]
  }
 ];
 
