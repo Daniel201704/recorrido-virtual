@@ -1,7 +1,7 @@
-// Recorrido 360 · editado el 3/12/2026, 4:32:54 p.m.
+// Recorrido 360 · editado el 3/12/2026, 4:46:16 p.m.
 // norte = hacia dónde (en grados, 0 = norte, 90 = este) mira el centro de la foto. null = falta orientar.
 // Las flechas se calculan solas con lat/lng y norte. Un camino con "yaw" usa ese valor fijo.
-const VERSION_DATOS = '1796337174490';
+const VERSION_DATOS = '1796337976501';
 const INICIO = 'p243';
 const PUNTOS = [
  {
@@ -688,7 +688,7 @@ const PUNTOS = [
   "angulo": 360,
   "norte": 133,
   "fecha": "2026-11-07 13:36",
-  "descripcion": "",
+  "descripcion": "Laboratorio de Arquitectura de Computadoras, Sala de Juicios Orales, Laboratorio de Ingeniería Industrial",
   "caminos": [
    {
     "a": "p033"
@@ -736,7 +736,7 @@ const PUNTOS = [
   "angulo": 360,
   "norte": 80,
   "fecha": "2026-11-07 13:38",
-  "descripcion": "",
+  "descripcion": "Laboratorios Digitales de Idiomas (DAL), CELE, Movilidad Estudiantil.",
   "caminos": [
    {
     "a": "p035"
@@ -4772,7 +4772,7 @@ const PUNTOS = [
   "angulo": 360,
   "norte": 112,
   "fecha": "2026-11-20 16:07",
-  "descripcion": "",
+  "descripcion": "Control Escolar, Dirección, Subdirección, Extensión y Vinculación, Servicio Social, Evaluación Profesional.",
   "caminos": [
    {
     "a": "p261"
