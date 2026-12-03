@@ -92,6 +92,9 @@
   body.mapa-grande #toggleMapa { bottom: calc(min(380px, 55vh) + 20px); }
 
   /* Ayuda y bienvenida */
+  #mouseMira { position: absolute; right: 12px; top: 152px; z-index: 1000; width: 32px; height: 32px; border-radius: 50%; border: 0; background: #fff; font-size: 16px; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.45); display: none; }
+  #mouseMira.off { opacity: .45; }
+  body.mouse-fino #mouseMira { display: block; }
   #ayuda { position: absolute; right: 12px; top: 112px; z-index: 1000; width: 32px; height: 32px; border-radius: 50%; border: 0; background: #fff; color: var(--verde); font: 700 17px "DM Sans", "Segoe UI", Roboto, Arial, sans-serif; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.45); }
   #bienvenida { position: fixed; inset: 0; z-index: 3000; background: rgba(0,0,0,.6); display: none; align-items: center; justify-content: center; padding: 16px; }
   #bienvenida.on { display: flex; }
@@ -134,12 +137,13 @@
 <button id="ampliar" title="Ampliar o reducir el mapa">⤢</button>
 <button id="toggleMapa" aria-pressed="true">Ocultar mapa</button>
 <button id="ayuda" title="Cómo usar el recorrido" aria-label="Cómo usar el recorrido">?</button>
+<button id="mouseMira" title="Mirar moviendo el mouse (activado)" aria-pressed="true">🖱️</button>
 <div id="bienvenida" role="dialog" aria-modal="true" aria-labelledby="bv-titulo">
   <div class="caja">
     <h2 id="bv-titulo">Bienvenido al recorrido virtual</h2>
     <p class="sub">Recorre el Centro Universitario UAEM Valle de México desde tu celular o computadora.</p>
     <ul>
-      <li><span class="ico">👆</span><span><b>Mira alrededor:</b> arrastra la foto con el dedo o el mouse.</span></li>
+      <li><span class="ico">👆</span><span><b>Mira alrededor:</b> en la computadora mueve el mouse hacia un lado de la pantalla y la vista gira sola (en el centro se detiene). En el celular arrastra con el dedo.</span></li>
       <li><span class="ico">⬆️</span><span><b>Avanza:</b> toca las flechas blancas; abajo dicen a qué lugar llevan.</span></li>
       <li><span class="ico">🗺️</span><span><b>Ubícate:</b> en el mapa, el punto dorado es donde estás. Toca otro punto para ir ahí.</span></li>
       <li><span class="ico">🔍</span><span><b>Busca:</b> escribe un edificio o un servicio, como “control escolar” o “biblioteca”.</span></li>
@@ -603,6 +607,57 @@ document.getElementById('ayuda').onclick = abrirAyuda;
 bienvenida.addEventListener('click', e => { if (e.target === bienvenida) cerrarAyuda(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && bienvenida.classList.contains('on')) cerrarAyuda(); });
 if (!leer('recorrido_visto')) abrirAyuda();
+
+// ---------- Mirar moviendo el mouse (solo computadora, sin hacer clic) ----------
+// Mientras más lejos del centro está el cursor, más rápido gira la vista.
+// En el centro hay una zona sin movimiento para poder apuntar y dar clic a las flechas.
+(function () {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  document.body.classList.add('mouse-fino');
+  const boton = document.getElementById('mouseMira');
+  let activo = !EDITAR && leer('recorrido_mouse') !== '0';
+  const pintar = () => {
+    boton.classList.toggle('off', !activo);
+    boton.setAttribute('aria-pressed', activo);
+    boton.title = 'Mirar moviendo el mouse (' + (activo ? 'activado' : 'desactivado') + ')';
+  };
+  pintar();
+  boton.onclick = () => { activo = !activo; guardar('recorrido_mouse', activo ? '1' : '0'); pintar(); };
+
+  const ZONA_X = 0.3, ZONA_Y = 0.45;     // zona central sin movimiento (fracción de media pantalla)
+  const VEL_YAW = 70, VEL_PITCH = 35;    // grados por segundo en la orilla
+  let mx = 0, my = 0, dentro = false, presionado = false, ultimo = 0;
+  const fuerza = (v, zona) => {
+    const a = Math.abs(v);
+    if (a <= zona) return 0;
+    const t = Math.min(1, (a - zona) / (1 - zona));
+    return Math.sign(v) * t * t;
+  };
+  panoDiv.addEventListener('mousemove', e => {
+    const r = panoDiv.getBoundingClientRect();
+    mx = (e.clientX - r.left) / r.width * 2 - 1;
+    my = (e.clientY - r.top) / r.height * 2 - 1;
+    // Sobre una flecha o los controles: no girar, para poder darles clic
+    dentro = !e.target.closest('.pnlm-hotspot-base, .pnlm-controls-container, .pnlm-panorama-info');
+  });
+  panoDiv.addEventListener('mouseleave', () => { dentro = false; });
+  window.addEventListener('blur', () => { dentro = false; });
+  panoDiv.addEventListener('mousedown', () => { presionado = true; });
+  window.addEventListener('mouseup', () => { presionado = false; });
+
+  function paso(t) {
+    const dt = ultimo ? Math.min(0.05, (t - ultimo) / 1000) : 0;
+    ultimo = t;
+    if (activo && dentro && !presionado && !caminando && viewer && viewer.isLoaded && viewer.isLoaded()
+        && !bienvenida.classList.contains('on')) {
+      const fx = fuerza(mx, ZONA_X), fy = fuerza(my, ZONA_Y);
+      if (fx) viewer.setYaw(viewer.getYaw() + fx * VEL_YAW * dt, false);
+      if (fy) viewer.setPitch(viewer.getPitch() - fy * VEL_PITCH * dt, false);
+    }
+    requestAnimationFrame(paso);
+  }
+  requestAnimationFrame(paso);
+})();
 
 // ---------- Inicio ----------
 irA(typeof INICIO !== 'undefined' && porId[INICIO] ? INICIO : PUNTOS[0].id);
